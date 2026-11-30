@@ -1,12 +1,12 @@
 {
- "fecha": "2026-11-29T17:42:16+00:00",
- "segundos": 1451,
- "productos": 707,
- "comparables": 103,
+ "fecha": "2026-11-30T22:11:23+00:00",
+ "segundos": 1431,
+ "productos": 706,
+ "comparables": 107,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 159,
+   "ofertas": 152,
    "paginas": 406,
    "productos_leidos": 406,
    "omitidos": {
@@ -15,7 +15,7 @@
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 159 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 152 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -43,11 +43,11 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 33,
+   "ofertas": 32,
    "paginas": 116,
    "productos_leidos": 116,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 19,
+    "no_es_suplemento_o_sin_tamano": 22,
     "sin_stock": 1
    },
    "errores": [],
@@ -62,12 +62,11 @@
   "Suplementate": {
    "estado": "ok",
    "ofertas": 186,
-   "paginas": 243,
+   "paginas": 273,
    "productos_leidos": 273,
    "omitidos": {
-    "sin_cambios_304": 30,
-    "no_es_suplemento_o_sin_tamano": 17,
-    "sin_stock": 28
+    "sin_stock": 38,
+    "no_es_suplemento_o_sin_tamano": 21
    },
    "errores": [],
    "tipo": "sitemap",
@@ -80,45 +79,47 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 73,
+   "ofertas": 75,
    "paginas": 191,
    "productos_leidos": 191,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 54
+    "no_es_suplemento_o_sin_tamano": 52
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 2,
-    "dudosos": 0
+    "correctos": 1,
+    "dudosos": 1
    }
   },
   "DeMusculos": {
-   "estado": "parcial",
+   "estado": "ok",
    "ofertas": 0,
    "paginas": 0,
    "productos_leidos": 0,
    "omitidos": {},
    "errores": [
-    "bloqueo: www.demusculos.com: acceso denegado (403) repetido"
+    "sitemap https://www.demusculos.com/sitemap.xml: HTTP 404 en https://www.demusculos.com/sitemap.xml"
    ],
-   "tipo": "auto",
+   "tipo": "sitemap",
    "errores_total": 1
   },
   "Morashop": {
    "estado": "ok",
    "ofertas": 0,
-   "paginas": 683,
-   "productos_leidos": 683,
+   "paginas": 677,
+   "productos_leidos": 677,
    "omitidos": {},
    "errores": [
-    "https://www.morashop.ar/productos/outlet-creatina-monohidrato-300-grs-gold-nutrition-maxima-calidad-sabor-natural-1dbe2/: HTTP 404 en https://www.morashop.ar/productos/outlet-creatina-monohidrato-300-grs-gold-nutrition-m"
+    "https://www.morashop.ar/productos/outlet-creatina-monohidratada-star-nutrition-300-gr-doypack-sabor-frutos-rojos-qzlad/: HTTP 404 en https://www.morashop.ar/productos/outlet-creatina-monohidratada-star-nutrition-300-gr-d",
+    "https://www.morashop.ar/productos/outlet-suplemento-en-polvo-age-biologique-hydrolyzed-collagen-colageno-sabor-pomelo-en-pote-de-200g-9b3xx/: HTTP 404 en https://www.morashop.ar/productos/outlet-suplemento-en-polvo-age-b",
+    "https://www.morashop.ar/productos/outlet-granger-pancake-proteico-300g-dulce-de-leche-mlbuu/: HTTP 404 en https://www.morashop.ar/productos/outlet-granger-pancake-proteico-300g-dulce-de-leche-mlbuu/"
    ],
    "tipo": "sitemap",
-   "errores_total": 1
+   "errores_total": 3
   },
   "Rosario Suplementos": {
    "estado": "ok",
@@ -165,12 +166,12 @@
   },
   "Farmacity": {
    "estado": "ok",
-   "ofertas": 111,
+   "ofertas": 109,
    "paginas": 25,
-   "productos_leidos": 952,
+   "productos_leidos": 955,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 584,
-    "sin_stock": 201
+    "no_es_suplemento_o_sin_tamano": 581,
+    "sin_stock": 202
    },
    "errores": [],
    "tipo": "vtex",
@@ -193,12 +194,29 @@
   },
   "Entreno": {
    "estado": "ok",
-   "ofertas": 154,
+   "ofertas": 150,
    "paginas": 416,
    "productos_leidos": 416,
    "omitidos": {
-    "sin_stock": 70,
-    "no_es_suplemento_o_sin_tamano": 31
+    "sin_stock": 76,
+    "no_es_suplemento_o_sin_tamano": 28
+   },
+   "errores": [],
+   "tipo": "sitemap",
+   "errores_total": 0,
+   "enlaces_verificados": {
+    "probados": 2,
+    "correctos": 1,
+    "dudosos": 1
+   }
+  },
+  "TR Fitness": {
+   "estado": "ok",
+   "ofertas": 70,
+   "paginas": 156,
+   "productos_leidos": 156,
+   "omitidos": {
+    "no_es_suplemento_o_sin_tamano": 20
    },
    "errores": [],
    "tipo": "sitemap",
@@ -206,24 +224,6 @@
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
-    "dudosos": 0
-   }
-  },
-  "TR Fitness": {
-   "estado": "conservada",
-   "ofertas": 0,
-   "paginas": 0,
-   "productos_leidos": 0,
-   "omitidos": {},
-   "errores": [
-    "bloqueo: trfitness.com.ar: demasiados fallos de conexión seguidos"
-   ],
-   "tipo": "auto",
-   "errores_total": 1,
-   "nota": "leyó 0 ofertas y antes tenía 72: se conserva la lectura anterior",
-   "enlaces_verificados": {
-    "probados": 2,
-    "correctos": 0,
     "dudosos": 0
    }
   },
@@ -253,18 +253,16 @@
   },
   "Central Oeste": {
    "estado": "ok",
-   "ofertas": 137,
-   "paginas": 535,
-   "productos_leidos": 535,
+   "ofertas": 134,
+   "paginas": 539,
+   "productos_leidos": 539,
    "omitidos": {
-    "sin_stock": 242,
-    "no_es_suplemento_o_sin_tamano": 139
+    "sin_stock": 241,
+    "no_es_suplemento_o_sin_tamano": 147
    },
-   "errores": [
-    "https://www.centraloeste.com.ar/7798115261609-barra-mervick-whey-protein-lemon-x46gr.html: HTTP 404 en https://www.centraloeste.com.ar/7798115261609-barra-mervick-whey-protein-lemon-x46gr.html"
-   ],
+   "errores": [],
    "tipo": "sitemap",
-   "errores_total": 1,
+   "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -275,10 +273,10 @@
    "estado": "ok",
    "ofertas": 1,
    "paginas": 17,
-   "productos_leidos": 4028,
+   "productos_leidos": 4027,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 10065,
-    "sin_stock": 5855
+    "sin_stock": 5759,
+    "no_es_suplemento_o_sin_tamano": 10159
    },
    "errores": [],
    "tipo": "shopify",
