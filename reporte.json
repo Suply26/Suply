@@ -1,21 +1,21 @@
 {
- "fecha": "2026-11-30T22:11:23+00:00",
- "segundos": 1431,
- "productos": 706,
- "comparables": 107,
+ "fecha": "2026-12-02T06:46:08+00:00",
+ "segundos": 1562,
+ "productos": 701,
+ "comparables": 105,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 152,
-   "paginas": 406,
-   "productos_leidos": 406,
+   "ofertas": 148,
+   "paginas": 407,
+   "productos_leidos": 407,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 69
+    "no_es_suplemento_o_sin_tamano": 71
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 152 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 148 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -43,12 +43,12 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 32,
+   "ofertas": 31,
    "paginas": 116,
    "productos_leidos": 116,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 22,
-    "sin_stock": 1
+    "no_es_suplemento_o_sin_tamano": 21,
+    "sin_stock": 2
    },
    "errores": [],
    "tipo": "sitemap",
@@ -61,12 +61,12 @@
   },
   "Suplementate": {
    "estado": "ok",
-   "ofertas": 186,
+   "ofertas": 184,
    "paginas": 273,
    "productos_leidos": 273,
    "omitidos": {
-    "sin_stock": 38,
-    "no_es_suplemento_o_sin_tamano": 21
+    "sin_stock": 41,
+    "no_es_suplemento_o_sin_tamano": 20
    },
    "errores": [],
    "tipo": "sitemap",
@@ -79,20 +79,20 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 75,
+   "ofertas": 76,
    "paginas": 191,
    "productos_leidos": 191,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 52
+    "no_es_suplemento_o_sin_tamano": 51
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 1,
-    "dudosos": 1
+    "correctos": 2,
+    "dudosos": 0
    }
   },
   "DeMusculos": {
@@ -110,16 +110,12 @@
   "Morashop": {
    "estado": "ok",
    "ofertas": 0,
-   "paginas": 677,
-   "productos_leidos": 677,
+   "paginas": 685,
+   "productos_leidos": 685,
    "omitidos": {},
-   "errores": [
-    "https://www.morashop.ar/productos/outlet-creatina-monohidratada-star-nutrition-300-gr-doypack-sabor-frutos-rojos-qzlad/: HTTP 404 en https://www.morashop.ar/productos/outlet-creatina-monohidratada-star-nutrition-300-gr-d",
-    "https://www.morashop.ar/productos/outlet-suplemento-en-polvo-age-biologique-hydrolyzed-collagen-colageno-sabor-pomelo-en-pote-de-200g-9b3xx/: HTTP 404 en https://www.morashop.ar/productos/outlet-suplemento-en-polvo-age-b",
-    "https://www.morashop.ar/productos/outlet-granger-pancake-proteico-300g-dulce-de-leche-mlbuu/: HTTP 404 en https://www.morashop.ar/productos/outlet-granger-pancake-proteico-300g-dulce-de-leche-mlbuu/"
-   ],
+   "errores": [],
    "tipo": "sitemap",
-   "errores_total": 3
+   "errores_total": 0
   },
   "Rosario Suplementos": {
    "estado": "ok",
@@ -149,15 +145,17 @@
    }
   },
   "ADN Nutrition": {
-   "estado": "conservada",
-   "ofertas": 0,
-   "paginas": 0,
-   "productos_leidos": 0,
-   "omitidos": {},
+   "estado": "ok",
+   "ofertas": 86,
+   "paginas": 517,
+   "productos_leidos": 517,
+   "omitidos": {
+    "sin_stock": 170,
+    "no_es_suplemento_o_sin_tamano": 24
+   },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 0 ofertas y antes tenía 87: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -166,12 +164,12 @@
   },
   "Farmacity": {
    "estado": "ok",
-   "ofertas": 109,
+   "ofertas": 111,
    "paginas": 25,
    "productos_leidos": 955,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 581,
-    "sin_stock": 202
+    "no_es_suplemento_o_sin_tamano": 587,
+    "sin_stock": 205
    },
    "errores": [],
    "tipo": "vtex",
@@ -194,20 +192,20 @@
   },
   "Entreno": {
    "estado": "ok",
-   "ofertas": 150,
+   "ofertas": 153,
    "paginas": 416,
    "productos_leidos": 416,
    "omitidos": {
-    "sin_stock": 76,
-    "no_es_suplemento_o_sin_tamano": 28
+    "sin_stock": 70,
+    "no_es_suplemento_o_sin_tamano": 29
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 1,
-    "dudosos": 1
+    "correctos": 2,
+    "dudosos": 0
    }
   },
   "TR Fitness": {
@@ -216,7 +214,7 @@
    "paginas": 156,
    "productos_leidos": 156,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 20
+    "no_es_suplemento_o_sin_tamano": 21
    },
    "errores": [],
    "tipo": "sitemap",
@@ -230,11 +228,9 @@
   "3F Suplementos": {
    "estado": "ok",
    "ofertas": 0,
-   "paginas": 0,
+   "paginas": 54,
    "productos_leidos": 54,
-   "omitidos": {
-    "sin_cambios_304": 54
-   },
+   "omitidos": {},
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0
@@ -253,12 +249,12 @@
   },
   "Central Oeste": {
    "estado": "ok",
-   "ofertas": 134,
-   "paginas": 539,
-   "productos_leidos": 539,
+   "ofertas": 129,
+   "paginas": 548,
+   "productos_leidos": 548,
    "omitidos": {
-    "sin_stock": 241,
-    "no_es_suplemento_o_sin_tamano": 147
+    "sin_stock": 251,
+    "no_es_suplemento_o_sin_tamano": 151
    },
    "errores": [],
    "tipo": "sitemap",
@@ -273,10 +269,10 @@
    "estado": "ok",
    "ofertas": 1,
    "paginas": 17,
-   "productos_leidos": 4027,
+   "productos_leidos": 4017,
    "omitidos": {
-    "sin_stock": 5759,
-    "no_es_suplemento_o_sin_tamano": 10159
+    "sin_stock": 5574,
+    "no_es_suplemento_o_sin_tamano": 10283
    },
    "errores": [],
    "tipo": "shopify",
