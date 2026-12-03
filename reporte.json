@@ -1,21 +1,21 @@
 {
- "fecha": "2026-12-02T06:46:08+00:00",
- "segundos": 1562,
- "productos": 701,
- "comparables": 105,
+ "fecha": "2026-12-03T11:13:16+00:00",
+ "segundos": 1419,
+ "productos": 692,
+ "comparables": 106,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 148,
+   "ofertas": 51,
    "paginas": 407,
    "productos_leidos": 407,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 71
+    "no_es_suplemento_o_sin_tamano": 29
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 148 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 51 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -43,7 +43,7 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 31,
+   "ofertas": 30,
    "paginas": 116,
    "productos_leidos": 116,
    "omitidos": {
@@ -61,12 +61,13 @@
   },
   "Suplementate": {
    "estado": "ok",
-   "ofertas": 184,
-   "paginas": 273,
+   "ofertas": 185,
+   "paginas": 262,
    "productos_leidos": 273,
    "omitidos": {
-    "sin_stock": 41,
-    "no_es_suplemento_o_sin_tamano": 20
+    "sin_stock": 35,
+    "no_es_suplemento_o_sin_tamano": 20,
+    "sin_cambios_304": 11
    },
    "errores": [],
    "tipo": "sitemap",
@@ -79,12 +80,12 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 76,
+   "ofertas": 75,
    "paginas": 191,
    "productos_leidos": 191,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 51
+    "no_es_suplemento_o_sin_tamano": 52
    },
    "errores": [],
    "tipo": "sitemap",
@@ -110,8 +111,8 @@
   "Morashop": {
    "estado": "ok",
    "ofertas": 0,
-   "paginas": 685,
-   "productos_leidos": 685,
+   "paginas": 684,
+   "productos_leidos": 684,
    "omitidos": {},
    "errores": [],
    "tipo": "sitemap",
@@ -150,7 +151,7 @@
    "paginas": 517,
    "productos_leidos": 517,
    "omitidos": {
-    "sin_stock": 170,
+    "sin_stock": 171,
     "no_es_suplemento_o_sin_tamano": 24
    },
    "errores": [],
@@ -164,12 +165,12 @@
   },
   "Farmacity": {
    "estado": "ok",
-   "ofertas": 111,
+   "ofertas": 110,
    "paginas": 25,
-   "productos_leidos": 955,
+   "productos_leidos": 953,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 587,
-    "sin_stock": 205
+    "no_es_suplemento_o_sin_tamano": 570,
+    "sin_stock": 207
    },
    "errores": [],
    "tipo": "vtex",
@@ -192,20 +193,20 @@
   },
   "Entreno": {
    "estado": "ok",
-   "ofertas": 153,
-   "paginas": 416,
-   "productos_leidos": 416,
+   "ofertas": 154,
+   "paginas": 421,
+   "productos_leidos": 421,
    "omitidos": {
-    "sin_stock": 70,
-    "no_es_suplemento_o_sin_tamano": 29
+    "sin_stock": 74,
+    "no_es_suplemento_o_sin_tamano": 31
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 2,
-    "dudosos": 0
+    "correctos": 1,
+    "dudosos": 1
    }
   },
   "TR Fitness": {
@@ -228,8 +229,8 @@
   "3F Suplementos": {
    "estado": "ok",
    "ofertas": 0,
-   "paginas": 54,
-   "productos_leidos": 54,
+   "paginas": 0,
+   "productos_leidos": 0,
    "omitidos": {},
    "errores": [],
    "tipo": "sitemap",
@@ -249,12 +250,12 @@
   },
   "Central Oeste": {
    "estado": "ok",
-   "ofertas": 129,
-   "paginas": 548,
-   "productos_leidos": 548,
+   "ofertas": 118,
+   "paginas": 553,
+   "productos_leidos": 553,
    "omitidos": {
-    "sin_stock": 251,
-    "no_es_suplemento_o_sin_tamano": 151
+    "no_es_suplemento_o_sin_tamano": 149,
+    "sin_stock": 269
    },
    "errores": [],
    "tipo": "sitemap",
@@ -267,21 +268,16 @@
   },
   "Decathlon": {
    "estado": "ok",
-   "ofertas": 1,
+   "ofertas": 0,
    "paginas": 17,
-   "productos_leidos": 4017,
+   "productos_leidos": 4012,
    "omitidos": {
-    "sin_stock": 5574,
-    "no_es_suplemento_o_sin_tamano": 10283
+    "no_es_suplemento_o_sin_tamano": 10132,
+    "sin_stock": 5738
    },
    "errores": [],
    "tipo": "shopify",
-   "errores_total": 0,
-   "enlaces_verificados": {
-    "probados": 1,
-    "correctos": 1,
-    "dudosos": 0
-   }
+   "errores_total": 0
   },
   "Nutrishop": {
    "estado": "conservada",
