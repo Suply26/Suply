@@ -1,21 +1,21 @@
 {
- "fecha": "2026-12-11T02:37:10+00:00",
- "segundos": 1593,
- "productos": 696,
+ "fecha": "2026-12-12T02:23:02+00:00",
+ "segundos": 1447,
+ "productos": 687,
  "comparables": 103,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 61,
+   "ofertas": 58,
    "paginas": 407,
    "productos_leidos": 407,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 29
+    "no_es_suplemento_o_sin_tamano": 21
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 61 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 58 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -24,17 +24,17 @@
   },
   "ENA Sport": {
    "estado": "conservada",
-   "ofertas": 59,
+   "ofertas": 63,
    "paginas": 1,
    "productos_leidos": 73,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 206,
-    "sin_stock": 14
+    "no_es_suplemento_o_sin_tamano": 208,
+    "sin_stock": 8
    },
    "errores": [],
    "tipo": "shopify",
    "errores_total": 0,
-   "nota": "leyó 59 ofertas y antes tenía 182: se conserva la lectura anterior",
+   "nota": "leyó 63 ofertas y antes tenía 182: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -43,11 +43,11 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 38,
-   "paginas": 121,
-   "productos_leidos": 121,
+   "ofertas": 37,
+   "paginas": 128,
+   "productos_leidos": 128,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 16,
+    "no_es_suplemento_o_sin_tamano": 20,
     "sin_stock": 1
    },
    "errores": [],
@@ -62,11 +62,11 @@
   "Suplementate": {
    "estado": "ok",
    "ofertas": 190,
-   "paginas": 275,
-   "productos_leidos": 275,
+   "paginas": 274,
+   "productos_leidos": 274,
    "omitidos": {
     "no_es_suplemento_o_sin_tamano": 24,
-    "sin_stock": 33
+    "sin_stock": 32
    },
    "errores": [],
    "tipo": "sitemap",
@@ -79,16 +79,18 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 72,
-   "paginas": 191,
-   "productos_leidos": 191,
+   "ofertas": 76,
+   "paginas": 190,
+   "productos_leidos": 190,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 53
+    "no_es_suplemento_o_sin_tamano": 51
    },
-   "errores": [],
+   "errores": [
+    "https://nutricionmuscular.com.ar/productos/2-colagenos-x-body-2-meses-de-uso-1ehk1/: HTTP 404 en https://nutricionmuscular.com.ar/productos/2-colagenos-x-body-2-meses-de-uso-1ehk1/"
+   ],
    "tipo": "sitemap",
-   "errores_total": 0,
+   "errores_total": 1,
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -110,12 +112,17 @@
   "Morashop": {
    "estado": "ok",
    "ofertas": 0,
-   "paginas": 688,
-   "productos_leidos": 688,
+   "paginas": 697,
+   "productos_leidos": 697,
    "omitidos": {},
-   "errores": [],
+   "errores": [
+    "https://www.morashop.ar/productos/outlet-suplemento-en-polvo-star-nutrition-platinum-whey-protein-907g-banana-19qep/: HTTP 404 en https://www.morashop.ar/productos/outlet-suplemento-en-polvo-star-nutrition-platinum-whey-",
+    "https://www.morashop.ar/productos/outlet-creatina-creavitalis-innovanaturals-300gr-naranja-qwx0x/: HTTP 404 en https://www.morashop.ar/productos/outlet-creatina-creavitalis-innovanaturals-300gr-naranja-qwx0x/",
+    "https://www.morashop.ar/productos/outlet-colageno-hidrolizado-polvo-200g-doypack-age-biologique-sabor-frutilla-8vdqw/: HTTP 404 en https://www.morashop.ar/productos/outlet-colageno-hidrolizado-polvo-200g-doypack-age-biol",
+    "https://www.morashop.ar/productos/outlet-bisglicinato-de-magnesio-ena-sport-x60-capsulas-200mg-sin-sabor-1nta0/: HTTP 404 en https://www.morashop.ar/productos/outlet-bisglicinato-de-magnesio-ena-sport-x60-capsulas-200mg-"
+   ],
    "tipo": "sitemap",
-   "errores_total": 0
+   "errores_total": 4
   },
   "Rosario Suplementos": {
    "estado": "ok",
@@ -150,7 +157,7 @@
    "paginas": 517,
    "productos_leidos": 517,
    "omitidos": {
-    "sin_stock": 170,
+    "sin_stock": 169,
     "no_es_suplemento_o_sin_tamano": 25
    },
    "errores": [],
@@ -168,8 +175,8 @@
    "paginas": 25,
    "productos_leidos": 954,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 584,
-    "sin_stock": 209
+    "no_es_suplemento_o_sin_tamano": 582,
+    "sin_stock": 211
    },
    "errores": [],
    "tipo": "vtex",
@@ -192,11 +199,11 @@
   },
   "Entreno": {
    "estado": "ok",
-   "ofertas": 153,
+   "ofertas": 155,
    "paginas": 427,
    "productos_leidos": 427,
    "omitidos": {
-    "sin_stock": 69,
+    "sin_stock": 74,
     "no_es_suplemento_o_sin_tamano": 30
    },
    "errores": [],
@@ -210,7 +217,7 @@
   },
   "TR Fitness": {
    "estado": "ok",
-   "ofertas": 69,
+   "ofertas": 71,
    "paginas": 156,
    "productos_leidos": 156,
    "omitidos": {
@@ -251,12 +258,12 @@
   },
   "Central Oeste": {
    "estado": "ok",
-   "ofertas": 106,
-   "paginas": 555,
-   "productos_leidos": 555,
+   "ofertas": 91,
+   "paginas": 556,
+   "productos_leidos": 556,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 151,
-    "sin_stock": 280
+    "no_es_suplemento_o_sin_tamano": 135,
+    "sin_stock": 312
    },
    "errores": [],
    "tipo": "sitemap",
@@ -271,10 +278,10 @@
    "estado": "ok",
    "ofertas": 0,
    "paginas": 17,
-   "productos_leidos": 4007,
+   "productos_leidos": 4012,
    "omitidos": {
-    "sin_stock": 5795,
-    "no_es_suplemento_o_sin_tamano": 9984
+    "sin_stock": 5774,
+    "no_es_suplemento_o_sin_tamano": 10004
    },
    "errores": [],
    "tipo": "shopify",
