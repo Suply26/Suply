@@ -1,25 +1,25 @@
 {
- "fecha": "2026-12-13T01:09:28+00:00",
- "segundos": 1513,
- "productos": 688,
- "comparables": 105,
+ "fecha": "2026-12-14T00:49:39+00:00",
+ "segundos": 1833,
+ "productos": 652,
+ "comparables": 97,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 61,
+   "ofertas": 57,
    "paginas": 413,
    "productos_leidos": 413,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 24
+    "no_es_suplemento_o_sin_tamano": 25
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 61 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 57 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 1,
-    "dudosos": 1
+    "correctos": 2,
+    "dudosos": 0
    }
   },
   "ENA Sport": {
@@ -43,11 +43,11 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 40,
-   "paginas": 128,
-   "productos_leidos": 128,
+   "ofertas": 36,
+   "paginas": 131,
+   "productos_leidos": 131,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 16,
+    "no_es_suplemento_o_sin_tamano": 19,
     "sin_stock": 1
    },
    "errores": [],
@@ -60,16 +60,21 @@
    }
   },
   "Suplementate": {
-   "estado": "ok",
-   "ofertas": 190,
-   "paginas": 41,
-   "productos_leidos": 274,
+   "estado": "parcial",
+   "ofertas": 139,
+   "paginas": 154,
+   "productos_leidos": 165,
    "omitidos": {
-    "sin_cambios_304": 233
+    "no_es_suplemento_o_sin_tamano": 12,
+    "sin_stock": 9,
+    "sin_cambios_304": 11
    },
-   "errores": [],
+   "errores": [
+    "https://suplementate.com.ar/producto/gold-nutrition-iso-whey-protein-2lbs: <urlopen error [Errno 104] Connection reset by peer>",
+    "https://suplementate.com.ar/producto/age-biologique-colageno-capsulas-hidrolizado-60-capsulas: <urlopen error timed out>"
+   ],
    "tipo": "sitemap",
-   "errores_total": 0,
+   "errores_total": 2,
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -78,20 +83,20 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 76,
+   "ofertas": 75,
    "paginas": 190,
    "productos_leidos": 190,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 51
+    "no_es_suplemento_o_sin_tamano": 52
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 2,
-    "dudosos": 0
+    "correctos": 1,
+    "dudosos": 1
    }
   },
   "DeMusculos": {
@@ -157,8 +162,8 @@
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 1,
-    "dudosos": 1
+    "correctos": 2,
+    "dudosos": 0
    }
   },
   "Farmacity": {
@@ -167,8 +172,8 @@
    "paginas": 25,
    "productos_leidos": 954,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 573,
-    "sin_stock": 211
+    "no_es_suplemento_o_sin_tamano": 577,
+    "sin_stock": 210
    },
    "errores": [],
    "tipo": "vtex",
@@ -195,25 +200,25 @@
    "paginas": 428,
    "productos_leidos": 428,
    "omitidos": {
-    "sin_stock": 73,
-    "no_es_suplemento_o_sin_tamano": 31
+    "sin_stock": 71,
+    "no_es_suplemento_o_sin_tamano": 30
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 2,
-    "dudosos": 0
+    "correctos": 1,
+    "dudosos": 1
    }
   },
   "TR Fitness": {
    "estado": "ok",
-   "ofertas": 71,
+   "ofertas": 67,
    "paginas": 156,
    "productos_leidos": 156,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 19
+    "no_es_suplemento_o_sin_tamano": 22
    },
    "errores": [],
    "tipo": "sitemap",
@@ -250,12 +255,12 @@
   },
   "Central Oeste": {
    "estado": "ok",
-   "ofertas": 92,
+   "ofertas": 91,
    "paginas": 557,
    "productos_leidos": 557,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 142,
-    "sin_stock": 305
+    "no_es_suplemento_o_sin_tamano": 141,
+    "sin_stock": 307
    },
    "errores": [],
    "tipo": "sitemap",
@@ -268,16 +273,21 @@
   },
   "Decathlon": {
    "estado": "ok",
-   "ofertas": 0,
+   "ofertas": 1,
    "paginas": 17,
    "productos_leidos": 4010,
    "omitidos": {
-    "sin_stock": 5831,
-    "no_es_suplemento_o_sin_tamano": 9939
+    "sin_stock": 5450,
+    "no_es_suplemento_o_sin_tamano": 10319
    },
    "errores": [],
    "tipo": "shopify",
-   "errores_total": 0
+   "errores_total": 0,
+   "enlaces_verificados": {
+    "probados": 1,
+    "correctos": 1,
+    "dudosos": 0
+   }
   },
   "Nutrishop": {
    "estado": "conservada",
