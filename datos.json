@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-16T04:26:46+00:00",
+ "actualizado": "2026-12-16T19:39:21+00:00",
  "productos": [
   {
    "marca": "102",
@@ -2995,6 +2995,98 @@
     [
      "2026-12-16",
      20800
+    ]
+   ]
+  },
+  {
+   "marca": "ENA",
+   "cat": "Aminoácidos",
+   "tipo": "glutamina",
+   "linea": "x150g",
+   "cant": 150,
+   "unidad": "g",
+   "name": "Ena Suplemento Deportivo x150g Glutamina Micronizada Polvo",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7792981058011_1.jpg",
+   "desc": "Ena Suplemento Deportivo x 150Grs Glutamina Micronizada Polvo",
+   "sabores": [],
+   "info": {},
+   "ean": "7792981058011",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Ena Suplemento Deportivo x150g Glutamina Micronizada Polvo",
+     "price": 17925.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981058011-ena-suplemento-deportivo-x-150g-glutamina-micronizada-polvo.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     18640
+    ],
+    [
+     "2026-11-26",
+     18640
+    ],
+    [
+     "2026-11-27",
+     18640
+    ],
+    [
+     "2026-11-28",
+     18640
+    ],
+    [
+     "2026-11-29",
+     18640
+    ],
+    [
+     "2026-11-30",
+     18640
+    ],
+    [
+     "2026-12-02",
+     17475
+    ],
+    [
+     "2026-12-03",
+     17475
+    ],
+    [
+     "2026-12-04",
+     17925
+    ],
+    [
+     "2026-12-05",
+     17925
+    ],
+    [
+     "2026-12-06",
+     17925
+    ],
+    [
+     "2026-12-07",
+     17925
+    ],
+    [
+     "2026-12-08",
+     17925
+    ],
+    [
+     "2026-12-10",
+     17475
+    ],
+    [
+     "2026-12-11",
+     17925
+    ],
+    [
+     "2026-12-16",
+     17925
     ]
    ]
   },
@@ -14609,33 +14701,6 @@
    ]
   },
   {
-   "marca": "Crudda",
-   "cat": "Barras y snacks",
-   "tipo": "",
-   "linea": "bullbar",
-   "cant": 60,
-   "unidad": "g",
-   "name": "BULLBAR",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/power-cake-barra-de-whey-protein-1-93eea0956a0af9259717973700114014-480-0.webp",
-   "desc": "BULLBAR - BARRA DE WHEY PROTEIN 60G X 10 UNIDADES. Recoleta al Fallo.",
-   "sabores": [],
-   "info": {},
-   "ean": "",
-   "ofertas": [
-    {
-     "store": "Recoleta al Fallo",
-     "titulo": "BULLBAR - BARRA DE WHEY PROTEIN 60G X 10 UNIDADES",
-     "price": 37498.75,
-     "lista": null,
-     "efectivo": 31874.0,
-     "url": "https://recoletaalfallo.com.ar/productos/ena-protein-bar/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    }
-   ],
-   "hist": []
-  },
-  {
    "marca": "Darkness",
    "cat": "Barras y snacks",
    "tipo": "",
@@ -15779,7 +15844,7 @@
      "price": 21248.75,
      "lista": null,
      "efectivo": 18061.0,
-     "url": "https://recoletaalfallo.com.ar/productos/mervicklab-barra-proteica-x-12-banana-7f31p/",
+     "url": "https://recoletaalfallo.com.ar/productos/crudda-avellana-y-chocolate-barra-proteica-x-40-gr-x-10-unidades/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -15815,7 +15880,7 @@
    "marca": "Gentech",
    "cat": "Barras y snacks",
    "tipo": "",
-   "linea": "bar",
+   "linea": "bar caja veggie",
    "cant": 10,
    "unidad": "u",
    "name": "Gentech Low Carb Protein Bar",
@@ -15831,7 +15896,7 @@
      "price": 19000.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/gentech-iron-bar-20-unidades/",
+     "url": "https://www.entreno.com.ar/productos/gentech-low-carb-protein-bar-10-unidades/",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -15848,68 +15913,136 @@
    ],
    "hist": [
     [
-     "2026-10-21",
+     "2026-10-12",
+     23875
+    ],
+    [
+     "2026-10-13",
+     23875
+    ],
+    [
+     "2026-10-19",
+     23875
+    ],
+    [
+     "2026-10-20",
+     23875
+    ],
+    [
+     "2026-10-22",
+     23875
+    ],
+    [
+     "2026-10-28",
      16000
     ],
     [
-     "2026-10-26",
+     "2026-10-29",
      16000
     ],
     [
-     "2026-10-27",
-     16000
-    ],
-    [
-     "2026-10-30",
-     16000
-    ],
-    [
-     "2026-10-31",
+     "2026-11-02",
      12000
     ],
     [
-     "2026-11-01",
+     "2026-11-03",
      12000
     ],
     [
-     "2026-11-05",
+     "2026-11-04",
+     23875
+    ],
+    [
+     "2026-11-06",
+     23875
+    ],
+    [
+     "2026-11-07",
      12000
     ],
     [
-     "2026-11-11",
+     "2026-11-08",
      12000
     ],
     [
-     "2026-11-12",
+     "2026-11-09",
      12000
     ],
     [
-     "2026-11-16",
+     "2026-11-10",
+     23875
+    ],
+    [
+     "2026-11-13",
      12000
     ],
     [
-     "2026-11-17",
+     "2026-11-15",
      12000
     ],
     [
-     "2026-11-18",
+     "2026-11-19",
      12000
     ],
     [
-     "2026-11-23",
+     "2026-11-20",
+     23875
+    ],
+    [
+     "2026-11-21",
+     23875
+    ],
+    [
+     "2026-11-22",
+     23875
+    ],
+    [
+     "2026-11-25",
      12000
     ],
     [
-     "2026-11-24",
+     "2026-11-26",
      12000
     ],
     [
-     "2026-11-30",
+     "2026-11-27",
+     23875
+    ],
+    [
+     "2026-12-02",
+     23875
+    ],
+    [
+     "2026-12-03",
      19000
     ],
     [
-     "2026-12-05",
+     "2026-12-04",
      19000
+    ],
+    [
+     "2026-12-07",
+     23875
+    ],
+    [
+     "2026-12-08",
+     23875
+    ],
+    [
+     "2026-12-10",
+     19000
+    ],
+    [
+     "2026-12-11",
+     19000
+    ],
+    [
+     "2026-12-12",
+     19000
+    ],
+    [
+     "2026-12-13",
+     23875
     ],
     [
      "2026-12-16",
@@ -16120,6 +16253,42 @@
     [
      "2026-12-16",
      45000
+    ]
+   ]
+  },
+  {
+   "marca": "Gillette",
+   "cat": "Barras y snacks",
+   "tipo": "",
+   "linea": "clear coolwave desodorante gel x82gr",
+   "cant": 82,
+   "unidad": "g",
+   "name": "Desodorante En Barra Gillette Clear Gel Coolwave x82gr",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/0/7/07702018913664_1__1.jpg",
+   "desc": "Los antitranspirantes Clear Gel de Gillette ofrecen protección antibacterial hasta por 48 horas contra un 99% de las bacterias que generan el mal olor corporal. Además, brinda fragancia que dura todo el día.",
+   "sabores": [],
+   "info": {},
+   "ean": "7702018913664",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Desodorante En Barra Gillette Clear Gel Coolwave x82gr",
+     "price": 15190.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7702018913664-desodorante-en-barra-gillette-clear-gel-coolwave-x82gr.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     10633
+    ],
+    [
+     "2026-12-16",
+     15190
     ]
    ]
   },
@@ -17543,7 +17712,7 @@
      "price": 38748.75,
      "lista": null,
      "efectivo": 32936.0,
-     "url": "https://recoletaalfallo.com.ar/productos/crudda-avellana-y-chocolate-barra-proteica-x-40-gr-x-10-unidades/",
+     "url": "https://recoletaalfallo.com.ar/productos/mervicklab-barra-proteica-x-12-banana-7f31p/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -22283,6 +22452,33 @@
    "marca": "ENA",
    "cat": "Colágeno",
    "tipo": "",
+   "linea": "complex enaccion x270gr",
+   "cant": 270,
+   "unidad": "g",
+   "name": "Suplemento Dietario Enaccion Colágeno Complex x270gr",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7792981006210_enaccion_colageno_complex.jpg",
+   "desc": "ENACCION COLAGENO COMPLEX® es un suplemento dietario formulado a base de péptidos de colágeno, Vitamina C, Magnesio, Cúrcuma y Ácido Hialurónico. SABOR LIMONADA.",
+   "sabores": [],
+   "info": {},
+   "ean": "7792981006210",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Suplemento Dietario Enaccion Colágeno Complex x270gr",
+     "price": 22750.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981006210-suplemento-dietario-enaccion-colageno-complex-x270gr.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": []
+  },
+  {
+   "marca": "ENA",
+   "cat": "Colágeno",
+   "tipo": "",
    "linea": "pure",
    "cant": 340,
    "unidad": "g",
@@ -23528,6 +23724,82 @@
     [
      "2026-12-16",
      68000
+    ]
+   ]
+  },
+  {
+   "marca": "Garden House",
+   "cat": "Colágeno",
+   "tipo": "hidrolizado",
+   "linea": "",
+   "cant": 60,
+   "unidad": "u",
+   "name": "Garden House Colágeno Hidrolizado x60 Capsulas",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/u/n/untitled_image_1__4_2.jpeg",
+   "desc": "El colágeno es una proteína que aporta aminoácidos fundamentales para la salud de piel, cabellos y uñas. El colágeno hidrolizado tiene la ventaja de ser más eficiente.",
+   "sabores": [],
+   "info": {},
+   "ean": "7798023940528",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Garden House Colágeno Hidrolizado x60 Capsulas",
+     "price": 15880.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7798023940528-garden-house-suplemento-dietario-colageno-hidrolizado-x60caps.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     15570
+    ],
+    [
+     "2026-11-26",
+     15570
+    ],
+    [
+     "2026-11-27",
+     15570
+    ],
+    [
+     "2026-11-28",
+     15570
+    ],
+    [
+     "2026-11-29",
+     15570
+    ],
+    [
+     "2026-11-30",
+     15570
+    ],
+    [
+     "2026-12-02",
+     15570
+    ],
+    [
+     "2026-12-03",
+     15570
+    ],
+    [
+     "2026-12-04",
+     15880
+    ],
+    [
+     "2026-12-05",
+     15880
+    ],
+    [
+     "2026-12-06",
+     15880
+    ],
+    [
+     "2026-12-16",
+     15880
     ]
    ]
   },
@@ -26136,8 +26408,8 @@
     {
      "store": "Farmacity",
      "titulo": "Suplemento Dietario Goodskin Extreme Collagen x 2 un x 15 Sobres c/u",
-     "price": 118500.0,
-     "lista": 237000.0,
+     "price": 129100.0,
+     "lista": 258200.0,
      "efectivo": null,
      "url": "https://www.farmacity.com/suplemento-dietario-goodskin-extreme-collagen-x-2-un-x-15-sobres-c-u/p?skuId=230163",
      "exacto": true,
@@ -26391,7 +26663,7 @@
     ],
     [
      "2026-12-16",
-     118500
+     129100
     ]
    ]
   },
@@ -30082,114 +30354,6 @@
     [
      "2026-12-16",
      18625
-    ]
-   ]
-  },
-  {
-   "marca": "Otowil",
-   "cat": "Colágeno",
-   "tipo": "",
-   "linea": "capilar crema tratamiento x250gr",
-   "cant": 250,
-   "unidad": "g",
-   "name": "Tratamiento Capilar Otowil En Crema Collagen-Pote x250gr",
-   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7798382385039.png",
-   "desc": "Restaura la hidratación y el brillo desde la raíz hasta las puntas. Repara las puntas abiertas, dejándolas suaves y revitalizadas. Fortalece cada hebra para evitar el quiebre y mantenerlo más saludable. Dale a tu pelo el cuidado intensivo que merece y hacelo…",
-   "sabores": [],
-   "info": {},
-   "ean": "",
-   "ofertas": [
-    {
-     "store": "Central Oeste",
-     "titulo": "Tratamiento Capilar Otowil En Crema Collagen-Pote x250gr",
-     "price": 12300.0,
-     "lista": null,
-     "efectivo": null,
-     "url": "https://www.centraloeste.com.ar/7798382385039-tratamiento-capilar-otowil-en-crema-collagen-pote-x250gr.html",
-     "exacto": true,
-     "seen": "2026-12-16"
-    }
-   ],
-   "hist": [
-    [
-     "2026-11-25",
-     12300
-    ],
-    [
-     "2026-11-26",
-     12300
-    ],
-    [
-     "2026-11-27",
-     12300
-    ],
-    [
-     "2026-11-28",
-     12300
-    ],
-    [
-     "2026-11-29",
-     12300
-    ],
-    [
-     "2026-11-30",
-     12300
-    ],
-    [
-     "2026-12-02",
-     12300
-    ],
-    [
-     "2026-12-03",
-     12300
-    ],
-    [
-     "2026-12-04",
-     12300
-    ],
-    [
-     "2026-12-05",
-     12300
-    ],
-    [
-     "2026-12-06",
-     12300
-    ],
-    [
-     "2026-12-07",
-     12300
-    ],
-    [
-     "2026-12-08",
-     12300
-    ],
-    [
-     "2026-12-10",
-     12300
-    ],
-    [
-     "2026-12-11",
-     12300
-    ],
-    [
-     "2026-12-12",
-     12300
-    ],
-    [
-     "2026-12-13",
-     12300
-    ],
-    [
-     "2026-12-14",
-     12300
-    ],
-    [
-     "2026-12-15",
-     12300
-    ],
-    [
-     "2026-12-16",
-     12300
     ]
    ]
   },
@@ -35469,6 +35633,162 @@
    "marca": "Vitalgen",
    "cat": "Colágeno",
    "tipo": "hidrolizado",
+   "linea": "blueberry",
+   "cant": 360,
+   "unidad": "g",
+   "name": "Vitalgen Colageno Hidrolizado Blueberry x360 g",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7792981070846.png",
+   "desc": "Excelente aporte antioxidante sabor arándanos (blueberry). Colabora a mantener la piel facial tersa, hidratada y sin flacidez. Polvo de fácil disolución que asiste también en el confort de articulaciones.",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Vitalgen Colageno Hidrolizado Blueberry x360 g",
+     "price": 25350.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981070846-vitalgen-colageno-hidrolizado-blueberry-x-360-g.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     31200
+    ],
+    [
+     "2026-11-26",
+     31200
+    ],
+    [
+     "2026-11-27",
+     31200
+    ],
+    [
+     "2026-11-28",
+     31200
+    ],
+    [
+     "2026-11-29",
+     31200
+    ],
+    [
+     "2026-11-30",
+     31200
+    ],
+    [
+     "2026-12-02",
+     25350
+    ],
+    [
+     "2026-12-03",
+     25350
+    ],
+    [
+     "2026-12-04",
+     25350
+    ],
+    [
+     "2026-12-05",
+     25350
+    ],
+    [
+     "2026-12-06",
+     25350
+    ],
+    [
+     "2026-12-07",
+     25350
+    ],
+    [
+     "2026-12-08",
+     25350
+    ],
+    [
+     "2026-12-10",
+     25350
+    ],
+    [
+     "2026-12-11",
+     25350
+    ],
+    [
+     "2026-12-16",
+     25350
+    ]
+   ]
+  },
+  {
+   "marca": "Vitalgen",
+   "cat": "Colágeno",
+   "tipo": "hidrolizado",
+   "linea": "x360gr",
+   "cant": 360,
+   "unidad": "g",
+   "name": "Suplemento Dietario Vitalgen x360gr Colageno Hidrolizado Naranja",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7792981006302_vitalgen_colageno_naranja_pote.jpg",
+   "desc": "Mejora la apariencia de la piel. Contribuye a dar firmeza a la piel. Actúa como un poderoso antioxidante. Regenera las células de la piel. Nutre la piel desde el interior, garantizando su regeneración con el fin de que luzca saludable y joven. Mejora la…",
+   "sabores": [],
+   "info": {},
+   "ean": "7792981006302",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Suplemento Dietario Vitalgen x360gr Colageno Hidrolizado Naranja",
+     "price": 25350.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981006302-suplemento-dietario-colageno-hidrolizado-naranja-vitalgen-x360gr.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     31200
+    ],
+    [
+     "2026-11-26",
+     31200
+    ],
+    [
+     "2026-11-27",
+     31200
+    ],
+    [
+     "2026-11-28",
+     31200
+    ],
+    [
+     "2026-11-29",
+     31200
+    ],
+    [
+     "2026-11-30",
+     31200
+    ],
+    [
+     "2026-12-02",
+     25350
+    ],
+    [
+     "2026-12-03",
+     25350
+    ],
+    [
+     "2026-12-16",
+     25350
+    ]
+   ]
+  },
+  {
+   "marca": "Vitalgen",
+   "cat": "Colágeno",
+   "tipo": "hidrolizado",
    "linea": "blueberry sobres",
    "cant": 15,
    "unidad": "u",
@@ -36886,6 +37206,50 @@
     [
      "2026-12-16",
      47047
+    ]
+   ]
+  },
+  {
+   "marca": "Ampk",
+   "cat": "Creatina",
+   "tipo": "monohidrato",
+   "linea": "sport x150gr",
+   "cant": 150,
+   "unidad": "g",
+   "name": "Ampk Suplemento Deportivo x150gr Sport Creatina",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7798008191396_1.jpg",
+   "desc": "La creatina es un compuesto orgánico que se encuentra de forma natural en nuestro cuerpo, principalmente en los músculos, y que desempeña un papel fundamental en la producción de energía durante el ejercicio de alta intensidad y corta duración. Al tomar un…",
+   "sabores": [],
+   "info": {},
+   "ean": "7798008191396",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Ampk Suplemento Deportivo x150gr Sport Creatina",
+     "price": 23050.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7798008191396-ampk-suplemento-deportivo-x150gr-sport-creatina.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     22250
+    ],
+    [
+     "2026-11-26",
+     22250
+    ],
+    [
+     "2026-11-27",
+     22250
+    ],
+    [
+     "2026-12-16",
+     23050
     ]
    ]
   },
@@ -39380,6 +39744,16 @@
    "ean": "",
    "ofertas": [
     {
+     "store": "Central Oeste",
+     "titulo": "Creatina Micronizada sin sabor x150g",
+     "price": 11750.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981010088-creatina-micronizada-s-sabor-env-x-150-g.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
      "store": "Nutrishop",
      "titulo": "Creatina Micronizada Sin Sabor x150g ENA SPORT",
      "price": 18800.0,
@@ -39501,7 +39875,7 @@
     ],
     [
      "2026-12-16",
-     18800
+     11750
     ]
    ]
   },
@@ -39512,7 +39886,7 @@
    "linea": "creapure",
    "cant": 200,
    "unidad": "g",
-   "name": "CREATINA MICRONIZADA CREAPURE 200g",
+   "name": "Creatina Monohidrato Creapure sin sabor x200gr",
    "imagen": "https://ibplunoeukmkpdki.public.blob.vercel-storage.com/uploads/2026/03/Suplementate_ENA_Creapure.webp",
    "desc": "ENA Creapure Creatina Monohidrato es un suplemento de alta pureza elaborado con materia prima Creapure® , reconocida por su calidad y origen alemán. Aporta 5 g de creatina por porción, ideal para mejorar la fuerza, el rendimiento físico y potenciar el…",
    "sabores": [],
@@ -39526,6 +39900,16 @@
      "lista": 56000.0,
      "efectivo": null,
      "url": "https://www.farmacity.com/creatina-monohidrato-ena-creapure-x-200-g/p?skuId=244251",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
+     "store": "Central Oeste",
+     "titulo": "Creatina Monohidrato Creapure sin sabor x200gr",
+     "price": 42000.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981070792-creatina-monohidrato-creapure-s-sabor-env-x-200-g.html",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -40104,6 +40488,58 @@
   {
    "marca": "ENA",
    "cat": "Creatina",
+   "tipo": "con magnesio",
+   "linea": "limonada",
+   "cant": 225,
+   "unidad": "g",
+   "name": "Ena Creatina + Magnesio Sabor Limonada x225 gr",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7792981072789-creatina-magnesio-limonada-env-x-225-g.png",
+   "desc": "Aporta 5 g de creatina monohidrato micronizada, que ayuda a aumentar el rendimiento físico en ejercicios repetidos de alta intensidad y corta duración. Suma 200 mg de magnesio elemental (Malato), que contribuye a reducir el cansancio y la fatiga. Contribuye…",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Ena Creatina + Magnesio Sabor Limonada x225 gr",
+     "price": 25200.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981072789-creatina-magnesio-limonada-env-x-225-g.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     28800
+    ],
+    [
+     "2026-11-26",
+     28800
+    ],
+    [
+     "2026-11-27",
+     28800
+    ],
+    [
+     "2026-11-28",
+     28800
+    ],
+    [
+     "2026-11-29",
+     28800
+    ],
+    [
+     "2026-12-16",
+     25200
+    ]
+   ]
+  },
+  {
+   "marca": "ENA",
+   "cat": "Creatina",
    "tipo": "monohidrato",
    "linea": "",
    "cant": 300,
@@ -40146,6 +40582,16 @@
      "seen": "2026-12-16"
     },
     {
+     "store": "Central Oeste",
+     "titulo": "Ena Suplemento Deportivo Creatina Fruit Punch x 300Grs",
+     "price": 30000.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981010071-ena-suplemento-deportivo-creatina-fruit-punch-x-300grs.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
      "store": "Disfit",
      "titulo": "Creatina Micronizada Doypack 300 gr - ENA",
      "price": 31158.0,
@@ -40181,7 +40627,7 @@
      "price": 32498.75,
      "lista": null,
      "efectivo": 27624.0,
-     "url": "https://recoletaalfallo.com.ar/productos/ena-creatina-monohidrato-creapure-200g-ssk8u/",
+     "url": "https://recoletaalfallo.com.ar/productos/ena-creatina-monohidrato-monodosis-15-sobres-e6key/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -40457,7 +40903,7 @@
      "price": 171900.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://trfitness.com.ar/productos/x6-creatina-250grs-xtrenght/",
+     "url": "https://trfitness.com.ar/productos/x6-creatina-300grs-gold-nutrition/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -43184,13 +43630,23 @@
    "linea": "",
    "cant": 1000,
    "unidad": "g",
-   "name": "Creatina Monohidrato",
+   "name": "ENA Creatina Micronizada 1 KG",
    "imagen": "https://nutrishop.com.ar/cdn/_n9v_Z8Kn-znvZWiMyHzYeNm0ckm5WMAiQMUs6CJgnDaezcYboJSsNa8e9DFwRbqHP0OfCZqbeOcSw6LaPp1P0tyYkkMkpMKrv3AynID4WmrgsilTCHepprKZ8r3WuKZ.webp",
    "desc": "Creatina Ena Monohidrato Micronizada 1kg: polvo sin sabor, 200 porciones de 5g, apta vegana y sin gluten. Envío gratis a todo el país.",
    "sabores": [],
    "info": {},
    "ean": "7792981071522",
    "ofertas": [
+    {
+     "store": "Entreno",
+     "titulo": "ENA Creatina Micronizada 1 KG",
+     "price": 79900.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.entreno.com.ar/productos/ena-creatina-micronizada-150-grs/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
     {
      "store": "ENA Sport",
      "titulo": "Creatina Monohidrato - 1 Kg / Neutro",
@@ -43469,7 +43925,7 @@
     ],
     [
      "2026-12-16",
-     86250
+     79900
     ]
    ]
   },
@@ -46870,33 +47326,6 @@
      19950
     ]
    ]
-  },
-  {
-   "marca": "Gold",
-   "cat": "Creatina",
-   "tipo": "monohidrato",
-   "linea": "",
-   "cant": 1000,
-   "unidad": "g",
-   "name": "GOLD",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/gold-333-7e63b443afd97c55d117970979510621-480-0.webp",
-   "desc": "Comprá online GOLD - CREATINA MONOHIDRATO 1KG por $82.498,75. Hacé tu pedido y pagalo online.",
-   "sabores": [],
-   "info": {},
-   "ean": "",
-   "ofertas": [
-    {
-     "store": "Recoleta al Fallo",
-     "titulo": "GOLD - CREATINA MONOHIDRATO 1KG",
-     "price": 82498.75,
-     "lista": null,
-     "efectivo": 70124.0,
-     "url": "https://recoletaalfallo.com.ar/productos/ena-creatina-electrolitos/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    }
-   ],
-   "hist": []
   },
   {
    "marca": "Gold Nutrition",
@@ -51558,7 +51987,7 @@
      "price": 35990.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/integralmedica-collagen-sport-450-gr/",
+     "url": "https://www.entreno.com.ar/productos/integralmedica-huger-preentreno-320-gr/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -53157,6 +53586,82 @@
     [
      "2026-12-16",
      29125
+    ]
+   ]
+  },
+  {
+   "marca": "Mervick",
+   "cat": "Creatina",
+   "tipo": "monohidrato",
+   "linea": "x300gr",
+   "cant": 300,
+   "unidad": "g",
+   "name": "Creatine Mervick Suplemento Dietario x300gr",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7798115260190_1_1_.jpg",
+   "desc": "Suplemento a base de Monohidrato de Creatina. Actua incrementando los depósitos musculares de fosfocreatina, favoreciendo la performance y resistencia muscular, mejora la fuerza máxima y la potencia.",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Creatine Mervick Suplemento Dietario x300gr",
+     "price": 30445.6,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7798115260190-creatine-mervick-sup-die-x300gr.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     38057
+    ],
+    [
+     "2026-11-26",
+     38057
+    ],
+    [
+     "2026-11-27",
+     38057
+    ],
+    [
+     "2026-11-28",
+     38057
+    ],
+    [
+     "2026-11-29",
+     38057
+    ],
+    [
+     "2026-11-30",
+     38057
+    ],
+    [
+     "2026-12-02",
+     30446
+    ],
+    [
+     "2026-12-03",
+     30446
+    ],
+    [
+     "2026-12-04",
+     30446
+    ],
+    [
+     "2026-12-05",
+     30446
+    ],
+    [
+     "2026-12-06",
+     30446
+    ],
+    [
+     "2026-12-16",
+     30446
     ]
    ]
   },
@@ -58632,7 +59137,7 @@
      "price": 210000.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://trfitness.com.ar/productos/x6-creatina-300grs-gold-nutrition/",
+     "url": "https://trfitness.com.ar/productos/x12-creatinas-300grs-on/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -61401,22 +61906,22 @@
    "cat": "Creatina",
    "tipo": "monohidrato",
    "linea": "",
-   "cant": 500,
+   "cant": 1275,
    "unidad": "g",
-   "name": "RAW Creatina Monohidratada 500g",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/creatine-monohydrate-500g-unflavored-1-0193d04cb3611e120e17745283722352-480-0.webp",
-   "desc": "Creatina monohidratada RAW 500g sin sabor para fuerza, resistencia y recuperación muscular. Agregala a tu rutina y potenciá tus resultados.",
+   "name": "RAW Creatina Monohidratada 1.275g",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/creatine-monohydrate-1-275kg-unflavored-250-1-e7c5df455bfeb5558a17860668089092-480-0.webp",
+   "desc": "Creatina monohidratada RAW pura y sin sabor para ganar fuerza, mejorar la recuperación y potenciar tu masa muscular. ¡Sumala a tu rutina!",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
     {
      "store": "Entreno",
-     "titulo": "RAW Creatina Monohidratada 500g",
-     "price": 71238.0,
+     "titulo": "RAW Creatina Monohidratada 1.275g",
+     "price": 127123.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/raw-creatina-monohidratada-1-275kg-yu777/",
+     "url": "https://www.entreno.com.ar/productos/raw-creatina-monohidratada-500g-oq5be/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -61424,223 +61929,227 @@
    "hist": [
     [
      "2026-10-12",
-     89048
+     159048
     ],
     [
      "2026-10-13",
-     89048
+     159048
     ],
     [
      "2026-10-14",
-     89048
+     159048
     ],
     [
      "2026-10-15",
-     89048
+     159048
     ],
     [
      "2026-10-16",
-     89048
+     159048
     ],
     [
      "2026-10-18",
-     89048
+     159048
     ],
     [
      "2026-10-19",
-     89048
+     159048
     ],
     [
      "2026-10-20",
-     71238
+     127123
     ],
     [
      "2026-10-21",
-     71238
+     127123
     ],
     [
      "2026-10-22",
-     71238
+     127123
     ],
     [
      "2026-10-23",
-     71238
+     127123
     ],
     [
      "2026-10-24",
-     71238
+     127123
     ],
     [
      "2026-10-25",
-     71238
+     127123
     ],
     [
      "2026-10-26",
-     71238
+     127123
     ],
     [
      "2026-10-27",
-     71238
+     127123
     ],
     [
      "2026-10-28",
-     71238
+     127123
     ],
     [
      "2026-10-29",
-     71238
+     127123
     ],
     [
      "2026-10-30",
-     71238
+     127123
     ],
     [
      "2026-10-31",
-     71238
+     127123
     ],
     [
      "2026-11-01",
-     71238
+     127123
     ],
     [
      "2026-11-02",
-     71238
+     127123
     ],
     [
      "2026-11-03",
-     71238
+     127123
     ],
     [
      "2026-11-04",
-     71238
+     127123
     ],
     [
      "2026-11-05",
-     71238
+     127123
     ],
     [
      "2026-11-06",
-     71238
+     127123
     ],
     [
      "2026-11-07",
-     71238
+     127123
     ],
     [
      "2026-11-08",
-     71238
+     127123
     ],
     [
      "2026-11-09",
-     71238
+     127123
     ],
     [
      "2026-11-10",
-     71238
+     127123
     ],
     [
      "2026-11-11",
-     71238
+     127123
     ],
     [
      "2026-11-12",
-     71238
+     127123
     ],
     [
      "2026-11-13",
-     71238
+     127123
     ],
     [
      "2026-11-15",
-     71238
+     127123
     ],
     [
      "2026-11-16",
-     71238
-    ],
-    [
-     "2026-11-17",
-     71238
-    ],
-    [
-     "2026-11-19",
-     71238
+     127123
     ],
     [
      "2026-11-20",
-     71238
+     127123
+    ],
+    [
+     "2026-11-21",
+     127123
     ],
     [
      "2026-11-22",
-     71238
+     127123
+    ],
+    [
+     "2026-11-23",
+     127123
     ],
     [
      "2026-11-24",
-     71238
+     127123
     ],
     [
      "2026-11-25",
-     71238
-    ],
-    [
-     "2026-11-26",
-     71238
+     127123
     ],
     [
      "2026-11-27",
-     71238
+     127123
     ],
     [
      "2026-11-28",
-     71238
+     127123
     ],
     [
      "2026-11-29",
-     71238
+     127123
     ],
     [
      "2026-11-30",
-     71238
+     127123
     ],
     [
      "2026-12-02",
-     71238
+     127123
     ],
     [
      "2026-12-03",
-     71238
+     127123
+    ],
+    [
+     "2026-12-04",
+     127123
+    ],
+    [
+     "2026-12-05",
+     127123
     ],
     [
      "2026-12-06",
-     71238
+     127123
+    ],
+    [
+     "2026-12-07",
+     127123
+    ],
+    [
+     "2026-12-08",
+     127123
     ],
     [
      "2026-12-10",
-     71238
-    ],
-    [
-     "2026-12-11",
-     71238
+     127123
     ],
     [
      "2026-12-12",
-     71238
+     127123
     ],
     [
      "2026-12-13",
-     71238
-    ],
-    [
-     "2026-12-14",
-     71238
+     127123
     ],
     [
      "2026-12-15",
-     71238
+     127123
     ],
     [
      "2026-12-16",
-     71238
+     127123
     ]
    ]
   },
@@ -65406,7 +65915,7 @@
      "price": 19095.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/star-nutrition-creatina-monohidrato-300-grs-doypack-sabor-frutos-rojos-xesfd/",
+     "url": "https://www.entreno.com.ar/productos/star-nutrition-creatina-monohidrato-eeuu-300-grs-doypack/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -65473,7 +65982,7 @@
    "linea": "",
    "cant": 300,
    "unidad": "g",
-   "name": "Creatina 300g DoyPack STAR NUTRITION.",
+   "name": "STAR",
    "imagen": "https://nutrishop.com.ar/cdn/c9X6EnZPdiB-zObmJSD0RtSb74p_W6kIlbt4V84ZFcxgwhnLFUcksG_AwKVsLykjtQud-_UuUnUu7xARGfb0Z0UY_6BO5uKujN7n9wfx7HS_PeT2GUSXzDlqk9Zcggdo.webp",
    "desc": "Creatina Monohidratada Star Nutrition en polvo de 300 g sabor limón: 5 g por porción, micronizada para mejor asimilación. Sin tacc, sin lactosa y apta vegano. Más de 100 vendidos. Envío gratis en tu…",
    "sabores": [],
@@ -65489,6 +65998,16 @@
      "url": "https://nutrishop.com.ar/creatina-star-nutrition/creatina-star-nutrition-en-polvo-sabor-frutos-rojos-x-300g/",
      "exacto": true,
      "seen": "2026-11-17"
+    },
+    {
+     "store": "Recoleta al Fallo",
+     "titulo": "STAR - CREATINA MONOHIDRATO 300G POTE",
+     "price": 29998.75,
+     "lista": null,
+     "efectivo": 25499.0,
+     "url": "https://recoletaalfallo.com.ar/productos/star-glutamina-150g/",
+     "exacto": true,
+     "seen": "2026-12-16"
     },
     {
      "store": "Disfit",
@@ -65507,16 +66026,6 @@
      "lista": null,
      "efectivo": null,
      "url": "https://suplementate.com.ar/producto/star-nutrition-creatina-monohidrato-doypack-300g",
-     "exacto": true,
-     "seen": "2026-12-16"
-    },
-    {
-     "store": "Entreno",
-     "titulo": "STAR NUTRITION CREATINA MONOHIDRATO 300 GRS DOYPACK",
-     "price": 31289.0,
-     "lista": null,
-     "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/star-nutrition-creatina-monohidrato-eeuu-300-grs-doypack/",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -71800,7 +72309,7 @@
      "price": 21900.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/xtrenght-creatine-500-grs/",
+     "url": "https://www.entreno.com.ar/productos/xtrenght-hydro-bcaa-360-grs/",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -76244,7 +76753,7 @@
     {
      "store": "Central Oeste",
      "titulo": "Crema Facial Bagovit Hidratante Pro Esencial x50gr",
-     "price": 23550.0,
+     "price": 23580.0,
      "lista": null,
      "efectivo": null,
      "url": "https://www.centraloeste.com.ar/7790375271176-crema-facial-bagovit-hidratante-pro-esencial-x50gr.html",
@@ -76331,7 +76840,7 @@
     ],
     [
      "2026-12-16",
-     23550
+     23580
     ]
    ]
   },
@@ -76964,114 +77473,6 @@
     [
      "2026-12-16",
      39933
-    ]
-   ]
-  },
-  {
-   "marca": "Dermaglos",
-   "cat": "Hidratación",
-   "tipo": "",
-   "linea": "crema facial refill x50gr",
-   "cant": 50,
-   "unidad": "g",
-   "name": "Crema Facial Dermaglos Hidratante Refill x50gr",
-   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7793742008702-2.jpg",
-   "desc": "Hipoalergénica. Apta piel sensible. Testeada dermatológica y oftalmológicamente. Sin TACC. Sin parabenos. No comedogénica. No testeado en animales.",
-   "sabores": [],
-   "info": {},
-   "ean": "",
-   "ofertas": [
-    {
-     "store": "Central Oeste",
-     "titulo": "Crema Facial Dermaglos Hidratante Refill x50gr",
-     "price": 21489.3,
-     "lista": null,
-     "efectivo": null,
-     "url": "https://www.centraloeste.com.ar/7793742008702-crema-facial-dermaglos-hidratante-refill-x50gr.html",
-     "exacto": true,
-     "seen": "2026-12-16"
-    }
-   ],
-   "hist": [
-    [
-     "2026-11-25",
-     17520
-    ],
-    [
-     "2026-11-26",
-     17520
-    ],
-    [
-     "2026-11-27",
-     17520
-    ],
-    [
-     "2026-11-28",
-     17520
-    ],
-    [
-     "2026-11-29",
-     17520
-    ],
-    [
-     "2026-11-30",
-     17520
-    ],
-    [
-     "2026-12-02",
-     20440
-    ],
-    [
-     "2026-12-03",
-     20440
-    ],
-    [
-     "2026-12-04",
-     20440
-    ],
-    [
-     "2026-12-05",
-     20440
-    ],
-    [
-     "2026-12-06",
-     20440
-    ],
-    [
-     "2026-12-07",
-     20440
-    ],
-    [
-     "2026-12-08",
-     20440
-    ],
-    [
-     "2026-12-10",
-     21489
-    ],
-    [
-     "2026-12-11",
-     21489
-    ],
-    [
-     "2026-12-12",
-     21489
-    ],
-    [
-     "2026-12-13",
-     21489
-    ],
-    [
-     "2026-12-14",
-     21489
-    ],
-    [
-     "2026-12-15",
-     21489
-    ],
-    [
-     "2026-12-16",
-     21489
     ]
    ]
   },
@@ -78660,6 +79061,70 @@
    ]
   },
   {
+   "marca": "Hinds",
+   "cat": "Hidratación",
+   "tipo": "",
+   "linea": "desodorante intrahidratante mujer rollon soft x55gr",
+   "cant": 55,
+   "unidad": "g",
+   "name": "Desodorante Rollon Mujer Hinds Intrahidratante Soft x55gr",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7794640171246-1_1.png",
+   "desc": "Contiene agentes humectantes que suavizan la piel de las axilas. Fórmula de óptima combinación de cuidado suave y protección eficaz. Protección durante 24 horas. Axilas secas y cuidadas durante todo el día. Fórmula sin alcohol que ayuda a evitar la irritación…",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Desodorante Rollon Mujer Hinds Intrahidratante Soft x55gr",
+     "price": 2392.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7794640171246-desodorante-rollon-mujer-hinds-intrahidratante-soft-x55gr.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     2850
+    ],
+    [
+     "2026-11-26",
+     2850
+    ],
+    [
+     "2026-11-27",
+     2850
+    ],
+    [
+     "2026-11-28",
+     2850
+    ],
+    [
+     "2026-11-29",
+     2850
+    ],
+    [
+     "2026-11-30",
+     2850
+    ],
+    [
+     "2026-12-02",
+     2280
+    ],
+    [
+     "2026-12-03",
+     2280
+    ],
+    [
+     "2026-12-16",
+     2392
+    ]
+   ]
+  },
+  {
    "marca": "Nutremax",
    "cat": "Hidratación",
    "tipo": "electrolitos",
@@ -80212,7 +80677,7 @@
    "linea": "",
    "cant": 60,
    "unidad": "u",
-   "name": "ENA Citrato de Magnesio 60 CAPS",
+   "name": "Magnesio Citrato x60 Capsulas",
    "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/ena-citrato-de-magnesio-7a74160c42db131da917915869155479-480-0.webp",
    "desc": "Comprá Citrato de Magnesio ENA 60 cápsulas original. Para músculos, descanso, energía y calambres. 15% OFF con transferencia o efectivo. Envío en el día en CABA y GBA y a todo el país.",
    "sabores": [],
@@ -80220,12 +80685,22 @@
    "ean": "7792981070389",
    "ofertas": [
     {
+     "store": "Central Oeste",
+     "titulo": "Magnesio Citrato x60 Capsulas",
+     "price": 12900.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981070389-magnesio-citrato-c-ps-x-60.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
      "store": "Entreno",
      "titulo": "ENA Citrato de Magnesio 60 CAPS",
      "price": 13760.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/ena-carnitina-pro-burn-60-caps/",
+     "url": "https://www.entreno.com.ar/productos/ena-zma-60-caps/",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -80245,7 +80720,7 @@
      "price": 19998.75,
      "lista": null,
      "efectivo": 16999.0,
-     "url": "https://recoletaalfallo.com.ar/productos/star-citrato-de-magnesio-60-capsulas/",
+     "url": "https://recoletaalfallo.com.ar/productos/ena-zma-300-mg-60-capsulas/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -80497,7 +80972,7 @@
     ],
     [
      "2026-12-16",
-     13760
+     12900
     ]
    ]
   },
@@ -85736,6 +86211,33 @@
    ]
   },
   {
+   "marca": "Holomagnesio",
+   "cat": "Magnesio",
+   "tipo": "",
+   "linea": "integral sobres",
+   "cant": 30,
+   "unidad": "u",
+   "name": "Holomagnesio Integral x 30 Sobres",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7796285297589_2_holomagnesio_integral_sobres.jpg",
+   "desc": "Alta absorción y efectividad: Formulado con citrato de magnesio, una de las formas más asimilables por el organismo. Apoya músculos y sistema nervioso: Ideal para prevenir calambres, contracturas y mejorar la respuesta neuromuscular. Reduce el estrés y mejora…",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Holomagnesio Integral x 30 Sobres",
+     "price": 22894.12,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7796285297589-holomagnesio-integral-sobres-x-30.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": []
+  },
+  {
    "marca": "Innova Naturals",
    "cat": "Magnesio",
    "tipo": "",
@@ -88079,7 +88581,7 @@
      "price": 16248.75,
      "lista": null,
      "efectivo": 13811.0,
-     "url": "https://recoletaalfallo.com.ar/productos/natulabs-glicinato-de-magnesio-1000mg-natulabs-60-capsulas-vegano-1bwso/",
+     "url": "https://recoletaalfallo.com.ar/productos/star-citrato-de-magnesio-60-capsulas/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -88282,13 +88784,121 @@
   {
    "marca": "Natuliv",
    "cat": "Magnesio",
+   "tipo": "citrato",
+   "linea": "naturliv",
+   "cant": 114,
+   "unidad": "g",
+   "name": "Citrato de Magnesio Pomelo Naturliv x 114 g",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7792981071102.png",
+   "desc": "El Citrato de Magnesio en polvo sabor limonada de Natuliv es un suplemento dietario diseñado para apoyar funciones esenciales del organismo. Aporta 260 mg de magnesio elemental por porción, contribuyendo al metabolismo energético, la función muscular y…",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Citrato de Magnesio Pomelo Naturliv x 114 g",
+     "price": 7050.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981071102-citrato-de-magnesio-pomelo-natuliv-114-g.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-28",
+     10575
+    ],
+    [
+     "2026-11-29",
+     10575
+    ],
+    [
+     "2026-11-30",
+     10575
+    ],
+    [
+     "2026-12-02",
+     7050
+    ],
+    [
+     "2026-12-16",
+     7050
+    ]
+   ]
+  },
+  {
+   "marca": "Natuliv",
+   "cat": "Magnesio",
    "tipo": "",
-   "linea": "b6 plus tacc zinc",
+   "linea": "",
+   "cant": 30,
+   "unidad": "u",
+   "name": "Magnesio 400 Natuliv x30 Comprimidos",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7792981070976.png",
+   "desc": "Previene deficiencias al cubrir el requerimiento diario de magnesio. Favorece el balance digestivo. Complemento natural.",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Magnesio 400 Natuliv x30 Comprimidos",
+     "price": 4475.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7792981070976-magnesio-400-natuliv-comp-x-30.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     5888
+    ],
+    [
+     "2026-11-26",
+     5888
+    ],
+    [
+     "2026-11-27",
+     5888
+    ],
+    [
+     "2026-11-28",
+     5888
+    ],
+    [
+     "2026-11-29",
+     5888
+    ],
+    [
+     "2026-11-30",
+     5888
+    ],
+    [
+     "2026-12-02",
+     3925
+    ],
+    [
+     "2026-12-16",
+     4475
+    ]
+   ]
+  },
+  {
+   "marca": "Natuliv",
+   "cat": "Magnesio",
+   "tipo": "",
+   "linea": "tacc",
    "cant": 30,
    "unidad": "u",
    "name": "NATULIV Magnesio Plus Zinc Vitamina B6 30 Capsulas Sin Tacc",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/natuliv-magnesio-plus-1-80794b4ae3dd63c28017863827106512-480-0.webp",
-   "desc": "Magnesio Plus NATULIV con zinc y vitamina B6 ayuda a reducir fatiga, apoyar músculos y defensas. Sin TACC. Sumalo a tu rutina.",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/natuliv-magnesio-400-1-9d934ba5215d27755517863850562533-480-0.webp",
+   "desc": "Magnesio 400 NATULIV con zinc y vitamina B6 para energía, músculos y huesos. Sin TACC y de alta absorción. ¡Sumalo a tu rutina!",
    "sabores": [],
    "info": {},
    "ean": "",
@@ -88299,218 +88909,6 @@
      "price": 5295.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/natuliv-citrato-de-magnesio-30-capsulas-sin-tacc-1cyig/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    }
-   ],
-   "hist": [
-    [
-     "2026-10-12",
-     14860
-    ],
-    [
-     "2026-10-13",
-     14860
-    ],
-    [
-     "2026-10-14",
-     14860
-    ],
-    [
-     "2026-10-15",
-     14860
-    ],
-    [
-     "2026-10-16",
-     14860
-    ],
-    [
-     "2026-10-19",
-     14860
-    ],
-    [
-     "2026-10-20",
-     6840
-    ],
-    [
-     "2026-10-21",
-     5295
-    ],
-    [
-     "2026-10-22",
-     6840
-    ],
-    [
-     "2026-10-24",
-     6840
-    ],
-    [
-     "2026-10-26",
-     5295
-    ],
-    [
-     "2026-10-27",
-     5295
-    ],
-    [
-     "2026-10-29",
-     5295
-    ],
-    [
-     "2026-10-31",
-     6840
-    ],
-    [
-     "2026-11-01",
-     5295
-    ],
-    [
-     "2026-11-02",
-     6840
-    ],
-    [
-     "2026-11-03",
-     6840
-    ],
-    [
-     "2026-11-04",
-     5295
-    ],
-    [
-     "2026-11-05",
-     5295
-    ],
-    [
-     "2026-11-06",
-     6840
-    ],
-    [
-     "2026-11-07",
-     5295
-    ],
-    [
-     "2026-11-08",
-     5295
-    ],
-    [
-     "2026-11-12",
-     5295
-    ],
-    [
-     "2026-11-13",
-     5295
-    ],
-    [
-     "2026-11-15",
-     6840
-    ],
-    [
-     "2026-11-16",
-     5295
-    ],
-    [
-     "2026-11-17",
-     6840
-    ],
-    [
-     "2026-11-19",
-     6840
-    ],
-    [
-     "2026-11-20",
-     6840
-    ],
-    [
-     "2026-11-21",
-     6840
-    ],
-    [
-     "2026-11-22",
-     5295
-    ],
-    [
-     "2026-11-24",
-     5295
-    ],
-    [
-     "2026-11-26",
-     6712
-    ],
-    [
-     "2026-11-30",
-     5295
-    ],
-    [
-     "2026-12-02",
-     4475
-    ],
-    [
-     "2026-12-03",
-     4475
-    ],
-    [
-     "2026-12-04",
-     4475
-    ],
-    [
-     "2026-12-05",
-     4475
-    ],
-    [
-     "2026-12-06",
-     4475
-    ],
-    [
-     "2026-12-07",
-     5295
-    ],
-    [
-     "2026-12-08",
-     6840
-    ],
-    [
-     "2026-12-10",
-     5295
-    ],
-    [
-     "2026-12-12",
-     6840
-    ],
-    [
-     "2026-12-14",
-     6840
-    ],
-    [
-     "2026-12-15",
-     5295
-    ],
-    [
-     "2026-12-16",
-     5295
-    ]
-   ]
-  },
-  {
-   "marca": "Natuliv",
-   "cat": "Magnesio",
-   "tipo": "citrato",
-   "linea": "tacc",
-   "cant": 30,
-   "unidad": "u",
-   "name": "NATULIV Citrato de Magnesio 30 Capsulas Sin Tacc",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/natuliv-citrato-de-magnesio-30-caps-1-f6e69c0f998735e42a17863986814621-480-0.webp",
-   "desc": "Citrato de magnesio NATULIV de alta absorción para apoyar músculos, nervios y huesos. Sin TACC. ¡Sumalo a tu rutina!",
-   "sabores": [],
-   "info": {},
-   "ean": "",
-   "ofertas": [
-    {
-     "store": "Entreno",
-     "titulo": "NATULIV Citrato de Magnesio 30 Capsulas Sin Tacc",
-     "price": 8990.0,
-     "lista": null,
-     "efectivo": null,
      "url": "https://www.entreno.com.ar/productos/natuliv-magnesio-plus-zinc-vitamina-b6-30-capsulas-sin-tacc-4trzo/",
      "exacto": true,
      "seen": "2026-12-16"
@@ -88518,252 +88916,68 @@
    ],
    "hist": [
     [
-     "2026-10-12",
-     14860
-    ],
-    [
-     "2026-10-13",
-     14860
-    ],
-    [
-     "2026-10-14",
-     14860
-    ],
-    [
-     "2026-10-15",
-     14860
-    ],
-    [
-     "2026-10-16",
-     14860
-    ],
-    [
      "2026-10-18",
      14860
     ],
     [
-     "2026-10-19",
-     14860
-    ],
-    [
-     "2026-10-20",
-     8990
-    ],
-    [
-     "2026-10-21",
-     8990
-    ],
-    [
-     "2026-10-22",
-     8990
-    ],
-    [
      "2026-10-23",
-     8990
-    ],
-    [
-     "2026-10-24",
-     8990
+     5295
     ],
     [
      "2026-10-25",
-     8990
-    ],
-    [
-     "2026-10-26",
-     8990
-    ],
-    [
-     "2026-10-27",
-     8990
+     5295
     ],
     [
      "2026-10-28",
-     8990
-    ],
-    [
-     "2026-10-29",
-     8990
+     5295
     ],
     [
      "2026-10-30",
-     8990
-    ],
-    [
-     "2026-10-31",
-     8990
-    ],
-    [
-     "2026-11-01",
-     8990
-    ],
-    [
-     "2026-11-02",
-     8990
-    ],
-    [
-     "2026-11-03",
-     8990
-    ],
-    [
-     "2026-11-04",
-     8990
-    ],
-    [
-     "2026-11-05",
-     8990
-    ],
-    [
-     "2026-11-06",
-     8990
-    ],
-    [
-     "2026-11-07",
-     8990
-    ],
-    [
-     "2026-11-08",
-     8990
+     5295
     ],
     [
      "2026-11-09",
-     8990
+     5295
     ],
     [
      "2026-11-10",
-     8990
+     5295
     ],
     [
      "2026-11-11",
-     8990
-    ],
-    [
-     "2026-11-12",
-     8990
-    ],
-    [
-     "2026-11-13",
-     8990
-    ],
-    [
-     "2026-11-15",
-     8990
-    ],
-    [
-     "2026-11-16",
-     8990
-    ],
-    [
-     "2026-11-17",
-     8990
+     5295
     ],
     [
      "2026-11-18",
-     8990
-    ],
-    [
-     "2026-11-19",
-     8990
-    ],
-    [
-     "2026-11-20",
-     8990
-    ],
-    [
-     "2026-11-21",
-     8990
-    ],
-    [
-     "2026-11-22",
-     8990
+     5295
     ],
     [
      "2026-11-23",
-     8990
-    ],
-    [
-     "2026-11-24",
-     8990
+     5295
     ],
     [
      "2026-11-25",
-     8990
-    ],
-    [
-     "2026-11-26",
-     8990
+     5295
     ],
     [
      "2026-11-27",
-     8990
+     5295
     ],
     [
      "2026-11-28",
-     8990
+     5295
     ],
     [
      "2026-11-29",
-     8990
-    ],
-    [
-     "2026-11-30",
-     8990
-    ],
-    [
-     "2026-12-02",
-     8990
-    ],
-    [
-     "2026-12-03",
-     8990
-    ],
-    [
-     "2026-12-04",
-     8990
-    ],
-    [
-     "2026-12-05",
-     8990
-    ],
-    [
-     "2026-12-06",
-     8990
-    ],
-    [
-     "2026-12-07",
-     8990
-    ],
-    [
-     "2026-12-08",
-     8990
-    ],
-    [
-     "2026-12-10",
-     8990
+     5295
     ],
     [
      "2026-12-11",
-     8990
-    ],
-    [
-     "2026-12-12",
-     8990
-    ],
-    [
-     "2026-12-13",
-     8990
-    ],
-    [
-     "2026-12-14",
-     8990
-    ],
-    [
-     "2026-12-15",
-     8990
+     5295
     ],
     [
      "2026-12-16",
-     8990
+     5295
     ]
    ]
   },
@@ -91871,22 +92085,12 @@
    "cant": 500,
    "unidad": "g",
    "name": "CITRATO DE MAGNESIO 500g- STAR NUTRITION",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/91-765ccddbf8d971b43f17771446428734-480-0.webp",
-   "desc": "Comprá Citrato de Magnesio en polvo Star Nutrition 500 g sin sabor, original. Para músculos, descanso, energía y calambres. 15% OFF con transferencia o efectivo. Envío en el día en CABA y GBA y a todo el país.",
+   "imagen": "https://ibplunoeukmkpdki.public.blob.vercel-storage.com/uploads/2026/04/Suplementate_StarNutrition_Magnesio_Polvo.webp",
+   "desc": "Star Nutrition Citrato Magnesio Polvo es un suplemento de alta pureza que aporta 397 mg de magnesio por porción , contribuyendo al correcto funcionamiento muscular y nervioso. Su formato en polvo permite una absorción eficiente y fácil dosificación, ideal…",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
-    {
-     "store": "Recoleta al Fallo",
-     "titulo": "STAR - Citrato de Magnesio Sin Sabor - Polvo 500 Gr",
-     "price": 33748.75,
-     "lista": null,
-     "efectivo": 28686.0,
-     "url": "https://recoletaalfallo.com.ar/productos/star-magnesio-210-gr/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    },
     {
      "store": "Disfit",
      "titulo": "CITRATO DE MAGNESIO 500g- STAR NUTRITION",
@@ -92165,7 +92369,7 @@
     ],
     [
      "2026-12-16",
-     33749
+     36231
     ]
    ]
   },
@@ -101698,6 +101902,33 @@
    ]
   },
   {
+   "marca": "Proavenal",
+   "cat": "Omega 3",
+   "tipo": "",
+   "linea": "crema emoliente omegatopic",
+   "cant": 750,
+   "unidad": "g",
+   "name": "Proavenal Omegatopic crema emoliente x 750 gr",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7798051854835.png",
+   "desc": "Disminuye la sequedad. Hidrata la piel. Alivia la picazón y la sensación de malestar. Refuerza la resistencia de la piel.",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Proavenal Omegatopic crema emoliente x 750 gr",
+     "price": 55528.18,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/7798051854835-proavenal-omegatopic-cr-emoliente-x-750-g.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": []
+  },
+  {
    "marca": "Pure Wellness",
    "cat": "Omega 3",
    "tipo": "",
@@ -102253,26 +102484,16 @@
    "marca": "Star Nutrition",
    "cat": "Omega 3",
    "tipo": "",
-   "linea": "fish oil",
+   "linea": "fish oil omega3",
    "cant": 60,
    "unidad": "u",
    "name": "STAR NUTRITION Omega3 Fish Oil x 60 Caps",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/71-0073883403c73a9e0c17771444721749-480-0.webp",
-   "desc": "Comprá Omega 3 Fish Oil Star Nutrition 60 cápsulas original, aceite de pescado con EPA y DHA. Para corazón, cerebro y articulaciones. 15% OFF con transferencia o efectivo. Envío en el día en CABA y GBA y a todo el país.",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/star-nutrition-omega3-fish-oil-x-60-caps-24a2a02fa3c6787af217501726265886-480-0.webp",
+   "desc": "Omega3 Fish Oil STAR NUTRITION aporta EPA y DHA para cuidar corazón, cerebro y articulaciones. Sumalo hoy a tu rutina.",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
-    {
-     "store": "Recoleta al Fallo",
-     "titulo": "STAR - Omega 3 Fish Oil - 60 Cápsulas",
-     "price": 38748.75,
-     "lista": null,
-     "efectivo": 32936.0,
-     "url": "https://recoletaalfallo.com.ar/productos/ena-fish-oil-omega-3-60-caps-heogy/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    },
     {
      "store": "Entreno",
      "titulo": "STAR NUTRITION Omega3 Fish Oil x 60 Caps",
@@ -102286,232 +102507,28 @@
    ],
    "hist": [
     [
-     "2026-10-14",
-     42100
+     "2026-10-12",
+     52606
     ],
     [
-     "2026-10-15",
-     42100
+     "2026-10-13",
+     52606
     ],
     [
-     "2026-10-16",
-     42100
-    ],
-    [
-     "2026-10-18",
-     42100
-    ],
-    [
-     "2026-10-19",
-     42100
-    ],
-    [
-     "2026-10-20",
+     "2026-11-20",
      42085
     ],
     [
-     "2026-10-21",
-     42100
-    ],
-    [
-     "2026-10-22",
-     35176
-    ],
-    [
-     "2026-10-23",
-     35176
-    ],
-    [
-     "2026-10-24",
-     35176
-    ],
-    [
-     "2026-10-25",
-     35176
-    ],
-    [
-     "2026-10-26",
-     35176
-    ],
-    [
-     "2026-10-27",
+     "2026-11-24",
      42085
     ],
     [
-     "2026-10-28",
-     35176
-    ],
-    [
-     "2026-10-29",
-     35176
-    ],
-    [
-     "2026-10-30",
-     35176
-    ],
-    [
-     "2026-10-31",
-     35176
-    ],
-    [
-     "2026-11-01",
-     35176
-    ],
-    [
-     "2026-11-02",
+     "2026-12-10",
      42085
-    ],
-    [
-     "2026-11-03",
-     35176
-    ],
-    [
-     "2026-11-04",
-     35176
-    ],
-    [
-     "2026-11-05",
-     35176
-    ],
-    [
-     "2026-11-06",
-     35176
-    ],
-    [
-     "2026-11-07",
-     35176
-    ],
-    [
-     "2026-11-08",
-     42085
-    ],
-    [
-     "2026-11-09",
-     35176
-    ],
-    [
-     "2026-11-10",
-     35176
-    ],
-    [
-     "2026-11-11",
-     35176
-    ],
-    [
-     "2026-11-12",
-     35176
-    ],
-    [
-     "2026-11-13",
-     35176
-    ],
-    [
-     "2026-11-15",
-     35176
-    ],
-    [
-     "2026-11-16",
-     35176
-    ],
-    [
-     "2026-11-17",
-     35176
-    ],
-    [
-     "2026-11-18",
-     35176
-    ],
-    [
-     "2026-11-19",
-     35176
-    ],
-    [
-     "2026-11-21",
-     37375
-    ],
-    [
-     "2026-11-22",
-     37375
-    ],
-    [
-     "2026-11-23",
-     37375
-    ],
-    [
-     "2026-11-25",
-     37375
-    ],
-    [
-     "2026-11-26",
-     37375
-    ],
-    [
-     "2026-11-27",
-     37375
-    ],
-    [
-     "2026-11-28",
-     37375
-    ],
-    [
-     "2026-11-29",
-     37375
-    ],
-    [
-     "2026-11-30",
-     37375
-    ],
-    [
-     "2026-12-02",
-     37375
-    ],
-    [
-     "2026-12-03",
-     38749
-    ],
-    [
-     "2026-12-04",
-     38749
-    ],
-    [
-     "2026-12-05",
-     38749
-    ],
-    [
-     "2026-12-06",
-     38749
-    ],
-    [
-     "2026-12-07",
-     38749
-    ],
-    [
-     "2026-12-08",
-     38749
-    ],
-    [
-     "2026-12-11",
-     38749
-    ],
-    [
-     "2026-12-12",
-     38749
-    ],
-    [
-     "2026-12-13",
-     38749
-    ],
-    [
-     "2026-12-14",
-     38749
-    ],
-    [
-     "2026-12-15",
-     38749
     ],
     [
      "2026-12-16",
-     38749
+     44189
     ]
    ]
   },
@@ -106780,7 +106797,7 @@
      "price": 71250.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/raw-essential-performance-pre-workout-25-servicios-610g-strawberry-kiwi-sin-cafeina-1xfgb/",
+     "url": "https://www.entreno.com.ar/productos/raw-essential-pre-workout-30-servicios-399g-orange-com7v/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -106912,73 +106929,28 @@
    "marca": "Raw Nutrition",
    "cat": "Pre-entreno",
    "tipo": "",
-   "linea": "cafeina essential performance servicios strawberry",
-   "cant": 610,
+   "linea": "cafeina essential peach servicios",
+   "cant": 423,
    "unidad": "g",
-   "name": "RAW Essential Performance Pre Workout 25 Servicios 610g Strawberry Kiwi",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/strawberry-kiwi-1-ab52af8cca34b5793217943598845573-480-0.webp",
-   "desc": "Pre entreno RAW Essential potencia fuerza, foco y bombeo sin cafeína. Ideal para entrenar de noche. ¡Probalo hoy!",
+   "name": "RAW Essential Pre Workout 30 Servicios 423g Peach Mango",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/peach-mango-1-bfd32f3e277239ee7117943568032463-480-0.webp",
+   "desc": "RAW Essential Pre Workout brinda energía limpia, enfoque y congestión muscular con cafeína, citrulina y beta-alanina. ¡Entrená mejor hoy!",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
     {
      "store": "Entreno",
-     "titulo": "RAW Essential Performance Pre Workout 25 Servicios 610g Strawberry Kiwi - Sin Cafeina",
+     "titulo": "RAW Essential Pre Workout 30 Servicios 423g Peach Mango - Con Cafeina",
      "price": 71250.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/raw-essential-pre-workout-13jr2/",
+     "url": "https://www.entreno.com.ar/productos/raw-essential-pre-workout-20-servicios-276g-blue-raspberry-con-cafeina-bba6x/",
      "exacto": true,
      "seen": "2026-12-16"
     }
    ],
-   "hist": [
-    [
-     "2026-12-04",
-     71250
-    ],
-    [
-     "2026-12-05",
-     71250
-    ],
-    [
-     "2026-12-06",
-     71250
-    ],
-    [
-     "2026-12-07",
-     71250
-    ],
-    [
-     "2026-12-10",
-     71250
-    ],
-    [
-     "2026-12-11",
-     71250
-    ],
-    [
-     "2026-12-12",
-     71250
-    ],
-    [
-     "2026-12-13",
-     71250
-    ],
-    [
-     "2026-12-14",
-     71250
-    ],
-    [
-     "2026-12-15",
-     71250
-    ],
-    [
-     "2026-12-16",
-     71250
-    ]
-   ]
+   "hist": []
   },
   {
    "marca": "Sin marca",
@@ -108091,6 +108063,114 @@
     [
      "2026-12-16",
      47250
+    ]
+   ]
+  },
+  {
+   "marca": "Ampk",
+   "cat": "Proteína",
+   "tipo": "whey",
+   "linea": "nutri vegan x506gr",
+   "cant": 506,
+   "unidad": "g",
+   "name": "Ampk Nutri Vegan Protein Doypack Frutilla x506gr",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/7/7/7798008191020_1.jpg",
+   "desc": "Ampk Vegan Protein cuenta con la mejor fuente de proteína vegana del mundo, ayuda a mantener o perder peso, ganar músculo y aportar minerales quelatados. Alto en proteínas y con 80 calorías por porción, este es el batido de proteína de origen vegetal…",
+   "sabores": [],
+   "info": {},
+   "ean": "7798008191020",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Ampk Nutri Vegan Protein Doypack Frutilla x506gr",
+     "price": 43250.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/ampk-nutri-vegan-protein-doypack-x506g-frutilla.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-11-25",
+     39950
+    ],
+    [
+     "2026-11-26",
+     39950
+    ],
+    [
+     "2026-11-27",
+     39950
+    ],
+    [
+     "2026-11-28",
+     39950
+    ],
+    [
+     "2026-11-29",
+     39950
+    ],
+    [
+     "2026-11-30",
+     39950
+    ],
+    [
+     "2026-12-02",
+     39950
+    ],
+    [
+     "2026-12-03",
+     39950
+    ],
+    [
+     "2026-12-04",
+     39950
+    ],
+    [
+     "2026-12-05",
+     39950
+    ],
+    [
+     "2026-12-06",
+     39950
+    ],
+    [
+     "2026-12-07",
+     39950
+    ],
+    [
+     "2026-12-08",
+     39950
+    ],
+    [
+     "2026-12-10",
+     39950
+    ],
+    [
+     "2026-12-11",
+     39950
+    ],
+    [
+     "2026-12-12",
+     39950
+    ],
+    [
+     "2026-12-13",
+     39950
+    ],
+    [
+     "2026-12-14",
+     39950
+    ],
+    [
+     "2026-12-15",
+     43250
+    ],
+    [
+     "2026-12-16",
+     43250
     ]
    ]
   },
@@ -109728,8 +109808,8 @@
    "cant": 3000,
    "unidad": "g",
    "name": "Body Advance Whey Protein 3kg",
-   "imagen": "https://ibplunoeukmkpdki.public.blob.vercel-storage.com/uploads/2026/05/Suplementate_BodyAdvance_WheyProtein3Kgs_01.webp",
-   "desc": "Body Advance Whey Protein 3 Kgs es proteína de suero a base de Whey Protein Concentrado con 24 g de proteína por porción de 40 g (32% VD) . Enriquecida con BCAA, Glutamina y Vitamina C . Industria Argentina. Disponible en Chocolate, Vainilla, Frutos Rojos y…",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/whey-protein-body-advance-3kg-vainilla-ff1b90301a1eb55c3317947029678666-480-0.webp",
+   "desc": "Comprá Whey Protein Body Advance 3 kg original, sabor vainilla o chocolate. 15% OFF con transferencia o efectivo. Envío en el día en CABA y GBA.",
    "sabores": [],
    "info": {},
    "ean": "",
@@ -109751,6 +109831,16 @@
      "lista": null,
      "efectivo": null,
      "url": "https://suplementate.com.ar/producto/body-advance-whey-protein-3kg",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
+     "store": "Recoleta al Fallo",
+     "titulo": "BODY ADVANCE - WHEY PROTEIN 3KG",
+     "price": 143748.75,
+     "lista": null,
+     "efectivo": 122186.0,
+     "url": "https://recoletaalfallo.com.ar/productos/body-advance-whey-protein-gold-line-907g-bwjyv/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -110091,7 +110181,7 @@
     {
      "store": "Entreno",
      "titulo": "DIABLA Súper Proteína Vegetal 660g",
-     "price": 85800.0,
+     "price": 72930.0,
      "lista": null,
      "efectivo": null,
      "url": "https://www.entreno.com.ar/productos/diabla-super-proteina-caja-x20-sobres-21g-proteina-vegetal-qv5ze/",
@@ -110346,7 +110436,7 @@
     ],
     [
      "2026-12-16",
-     85800
+     72930
     ]
    ]
   },
@@ -110367,7 +110457,7 @@
     {
      "store": "Entreno",
      "titulo": "DIABLA Súper Proteína Caja x20 Sobres 21g Proteína Vegetal",
-     "price": 69999.0,
+     "price": 59500.0,
      "lista": null,
      "efectivo": null,
      "url": "https://www.entreno.com.ar/productos/diabla-super-proteina-vegetal-660g-1sikk/",
@@ -110622,7 +110712,7 @@
     ],
     [
      "2026-12-16",
-     69999
+     59500
     ]
    ]
   },
@@ -111017,254 +111107,6 @@
    "linea": "made true",
    "cant": 450,
    "unidad": "g",
-   "name": "Suplemento Deportivo Ena Whey Protein True Made Vainilla x 453 g",
-   "imagen": "https://farmacityar.vteximg.com.br/arquivos/ids/251651/154545_suplemento-dietario-whey-protein-sabor-vainilla-x-453-gr_imagen-1.jpg?v=638422214798800000",
-   "desc": "Descripción Suplemento Dietario a base de proteína de suero de leche. Proporciona un gran apoyo en la nutrición de quienes quieren aumentar la masa muscular y mejorar la recuperación. Gran apoyo en la nutrición del deportista. Proteína instantánea de máxima…",
-   "sabores": [],
-   "info": {},
-   "ean": "7792981063008",
-   "ofertas": [
-    {
-     "store": "Farmacity",
-     "titulo": "Suplemento Deportivo Ena Whey Protein True Made Vainilla x 453 g",
-     "price": 52700.0,
-     "lista": 62000.0,
-     "efectivo": null,
-     "url": "https://www.farmacity.com/suplemento-dietario-whey-protein-sabor-vainilla-x-453-gr/p?skuId=154545",
-     "exacto": true,
-     "seen": "2026-12-16"
-    }
-   ],
-   "hist": [
-    [
-     "2026-10-12",
-     52700
-    ],
-    [
-     "2026-10-13",
-     52700
-    ],
-    [
-     "2026-11-17",
-     52700
-    ],
-    [
-     "2026-11-18",
-     52700
-    ],
-    [
-     "2026-11-19",
-     52700
-    ],
-    [
-     "2026-11-20",
-     52700
-    ],
-    [
-     "2026-11-21",
-     52700
-    ],
-    [
-     "2026-11-23",
-     52700
-    ],
-    [
-     "2026-11-25",
-     52700
-    ],
-    [
-     "2026-11-26",
-     52700
-    ],
-    [
-     "2026-11-27",
-     52700
-    ],
-    [
-     "2026-12-03",
-     52700
-    ],
-    [
-     "2026-12-04",
-     52700
-    ],
-    [
-     "2026-12-05",
-     52700
-    ],
-    [
-     "2026-12-06",
-     52700
-    ],
-    [
-     "2026-12-07",
-     52700
-    ],
-    [
-     "2026-12-08",
-     52700
-    ],
-    [
-     "2026-12-10",
-     52700
-    ],
-    [
-     "2026-12-11",
-     52700
-    ],
-    [
-     "2026-12-12",
-     52700
-    ],
-    [
-     "2026-12-13",
-     52700
-    ],
-    [
-     "2026-12-14",
-     52700
-    ],
-    [
-     "2026-12-15",
-     52700
-    ],
-    [
-     "2026-12-16",
-     52700
-    ]
-   ]
-  },
-  {
-   "marca": "ENA",
-   "cat": "Proteína",
-   "tipo": "whey",
-   "linea": "made true",
-   "cant": 450,
-   "unidad": "g",
-   "name": "Suplemento Deportivo Ena Whey Protein True Made Chocolate x 453 g",
-   "imagen": "https://farmacityar.vteximg.com.br/arquivos/ids/251652/154546_suplemento-dietario-whey-protein-sabor-chocolate-x-453-gr_imagen-1.jpg?v=638422216484930000",
-   "desc": "Nombre Suplemento Deportivo Ena Whey Protein True Made Chocolate x 453 g Descripción: Suplemento Dietario a base de proteína de suero de leche. Proporciona un gran apoyo en la nutrición de quienes quieren aumentar la masa muscular y mejorar la recuperación.…",
-   "sabores": [],
-   "info": {},
-   "ean": "7792981063015",
-   "ofertas": [
-    {
-     "store": "Farmacity",
-     "titulo": "Suplemento Deportivo Ena Whey Protein True Made Chocolate x 453 g",
-     "price": 52700.0,
-     "lista": 62000.0,
-     "efectivo": null,
-     "url": "https://www.farmacity.com/suplemento-dietario-whey-protein-sabor-chocolate-x-453-gr/p?skuId=154546",
-     "exacto": true,
-     "seen": "2026-12-16"
-    }
-   ],
-   "hist": [
-    [
-     "2026-10-12",
-     52700
-    ],
-    [
-     "2026-10-13",
-     52700
-    ],
-    [
-     "2026-11-17",
-     52700
-    ],
-    [
-     "2026-11-18",
-     52700
-    ],
-    [
-     "2026-11-19",
-     52700
-    ],
-    [
-     "2026-11-20",
-     52700
-    ],
-    [
-     "2026-11-21",
-     52700
-    ],
-    [
-     "2026-11-23",
-     52700
-    ],
-    [
-     "2026-11-25",
-     52700
-    ],
-    [
-     "2026-11-26",
-     52700
-    ],
-    [
-     "2026-11-27",
-     52700
-    ],
-    [
-     "2026-12-03",
-     52700
-    ],
-    [
-     "2026-12-04",
-     52700
-    ],
-    [
-     "2026-12-05",
-     52700
-    ],
-    [
-     "2026-12-06",
-     52700
-    ],
-    [
-     "2026-12-07",
-     52700
-    ],
-    [
-     "2026-12-08",
-     52700
-    ],
-    [
-     "2026-12-10",
-     52700
-    ],
-    [
-     "2026-12-11",
-     52700
-    ],
-    [
-     "2026-12-12",
-     52700
-    ],
-    [
-     "2026-12-13",
-     52700
-    ],
-    [
-     "2026-12-14",
-     52700
-    ],
-    [
-     "2026-12-15",
-     52700
-    ],
-    [
-     "2026-12-16",
-     52700
-    ]
-   ]
-  },
-  {
-   "marca": "ENA",
-   "cat": "Proteína",
-   "tipo": "whey",
-   "linea": "made true",
-   "cant": 450,
-   "unidad": "g",
    "name": "Suplemento Deportivo Ena Whey Protein True Made Cookies and Cream x 453 g",
    "imagen": "https://farmacityar.vteximg.com.br/arquivos/ids/251653/154547_suplemento-dietario-whey-protein-sabor-cookies-x-453-gr_imagen-1.jpg?v=638422218353230000",
    "desc": "Nombre Suplemento Dietario Ena Whey Protein sabor cookies x 453 gr Descripción Suplemento Dietario a base de proteína de suero de leche. Proporciona un gran apoyo en la nutrición de quienes quieren aumentar la masa muscular y mejorar la recuperación. Gran…",
@@ -111540,12 +111382,22 @@
    "cant": 450,
    "unidad": "g",
    "name": "Truemade Whey Protein",
-   "imagen": "https://ibplunoeukmkpdki.public.blob.vercel-storage.com/catalog/1780064765495-Suplementate_ENA_TruemadeWhey_frente-bUGPAle8w4Rcq5EoYmLWC4IWpA2XfD.webp",
-   "desc": "ENA Truemade Whey Protein 1Lb : blend de proteína de suero concentrada + aislada con 25 g de proteína y 6 g de BCAA por porción. 14 servicios. Industria Argentina.",
+   "imagen": "https://farmacityar.vteximg.com.br/arquivos/ids/251651/154545_suplemento-dietario-whey-protein-sabor-vainilla-x-453-gr_imagen-1.jpg?v=638422214798800000",
+   "desc": "Descripción Suplemento Dietario a base de proteína de suero de leche. Proporciona un gran apoyo en la nutrición de quienes quieren aumentar la masa muscular y mejorar la recuperación. Gran apoyo en la nutrición del deportista. Proteína instantánea de máxima…",
    "sabores": [],
    "info": {},
-   "ean": "",
+   "ean": "7792981063008",
    "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Suplemento Deportivo Whey Protein Truemade Chocolate X453g",
+     "price": 49600.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/suplemento-deportivo-whey-protein-truemade-chocol-453g-1lb.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
     {
      "store": "ENA Sport",
      "titulo": "Truemade Whey Protein - Vainilla Ice Cream / 1 Lb (453 Gr)",
@@ -111572,7 +111424,7 @@
      "price": 55800.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/ena-whey-protein-true-made-2-05-lb/",
+     "url": "https://www.entreno.com.ar/productos/ena-whey-protein-truemade-5-lb/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -111688,7 +111540,7 @@
     ],
     [
      "2026-12-16",
-     52700
+     49600
     ]
    ]
   },
@@ -113293,6 +113145,16 @@
      "seen": "2026-12-16"
     },
     {
+     "store": "Entreno",
+     "titulo": "ENA 100% Whey 2 LIBRAS",
+     "price": 80100.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.entreno.com.ar/productos/ena-isoprot-2-05-lb/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
      "store": "ENA Sport",
      "titulo": "100% Whey Protein - Vainilla / 2 lb (900 grs)",
      "price": 80100.0,
@@ -114146,7 +114008,7 @@
      "price": 103500.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/ena-isoprot-2-05-lb/",
+     "url": "https://www.entreno.com.ar/productos/ena-whey-x-pro-2-lb/",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -119940,16 +119802,6 @@
    "ean": "",
    "ofertas": [
     {
-     "store": "Recoleta al Fallo",
-     "titulo": "GOLD - 100% WHEY PROTEIN 910 GRS",
-     "price": 87498.75,
-     "lista": null,
-     "efectivo": 74374.0,
-     "url": "https://recoletaalfallo.com.ar/productos/gold-iso-whey-vainilla-910-grs-4gwy7/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    },
-    {
      "store": "Entreno",
      "titulo": "GOLD NUTRITION 100% Whey Protein 2 LB",
      "price": 89511.0,
@@ -120227,7 +120079,7 @@
     ],
     [
      "2026-12-16",
-     87499
+     89511
     ]
    ]
   },
@@ -120514,13 +120366,23 @@
    "linea": "iso",
    "cant": 910,
    "unidad": "g",
-   "name": "Gold Nutrition ISO Whey Protein 2lbs",
+   "name": "GOLD NUTRITION ISO Gold Protein Hidrolized 2 LB",
    "imagen": "https://ibplunoeukmkpdki.public.blob.vercel-storage.com/uploads/2026/04/Suplementate_GoldNutrition_ISO.webp",
    "desc": "Gold Nutrition ISO Whey es una proteína Premium Isolate & Hidrolizado de rápida absorción. Aporta 29 g de proteína por porción , BCAAs, Glutamina, 0 g de grasas trans, 0 g de grasas saturadas y mínimos carbohidratos. Con 26 porciones por envase , es la opción…",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
+    {
+     "store": "Entreno",
+     "titulo": "GOLD NUTRITION ISO Gold Protein Hidrolized 2 LB",
+     "price": 112644.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.entreno.com.ar/productos/gold-nutrition-vegetal-protein-isolate-2-lb/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
     {
      "store": "Disfit",
      "titulo": "ISO GOLD PROTEIN 2 LBS - GOLD NUTRITION",
@@ -120538,6 +120400,16 @@
      "lista": null,
      "efectivo": null,
      "url": "https://suplementate.com.ar/producto/gold-nutrition-iso-whey-protein-2lbs",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
+     "store": "Recoleta al Fallo",
+     "titulo": "GOLD - ISO WHEY PROTEIN 910 GRS",
+     "price": 134998.75,
+     "lista": null,
+     "efectivo": 114749.0,
+     "url": "https://recoletaalfallo.com.ar/productos/whey-protein-body-advance-3kg/",
      "exacto": true,
      "seen": "2026-12-16"
     }
@@ -120789,7 +120661,7 @@
     ],
     [
      "2026-12-16",
-     121333
+     112644
     ]
    ]
   },
@@ -124490,23 +124362,13 @@
    "linea": "100pct pure",
    "cant": 900,
    "unidad": "g",
-   "name": "INTEGRALMEDICA Whey 100% Pure 900 gr",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/integralmedica-whey-100-pure-900-gr-chocolate-b262b59f898ebd58a317732511096401-480-0.webp",
-   "desc": "Proteína whey INTEGRALMEDICA de rápida absorción, 20g por porción y aminoácidos esenciales. Apoya tu recuperación y masa muscular.",
+   "name": "Proteina Whey 100% Pure 900 gr",
+   "imagen": "",
+   "desc": "",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
-    {
-     "store": "Entreno",
-     "titulo": "INTEGRALMEDICA Whey 100% Pure 900 gr",
-     "price": 79950.0,
-     "lista": null,
-     "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/integralmedica-huger-preentreno-320-gr/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    },
     {
      "store": "Disfit",
      "titulo": "Proteina Whey 100% Pure 900 gr - Integralmedica",
@@ -124765,7 +124627,7 @@
     ],
     [
      "2026-12-16",
-     79950
+     90358
     ]
    ]
   },
@@ -132484,13 +132346,23 @@
    "linea": "platinum",
    "cant": 907,
    "unidad": "g",
-   "name": "PLATINUM WHEY PROTEIN 2 LBS",
-   "imagen": "",
-   "desc": "",
+   "name": "STAR",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/star-platinum-whey-2lb-1uevp-27c571143da51b392717915869269973-480-0.webp",
+   "desc": "Comprá Proteína Platinum Whey Protein Star Nutrition 2 Lb original, en varios sabores. Ideal para ganar masa muscular y recuperarte. 15% OFF con transferencia o efectivo. Envío en el día en CABA y GBA y a todo el país.",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
+    {
+     "store": "Recoleta al Fallo",
+     "titulo": "STAR - PLATINUM WHEY 2LB",
+     "price": 108748.75,
+     "lista": null,
+     "efectivo": 92436.0,
+     "url": "https://recoletaalfallo.com.ar/productos/star-collagen-whey-2lb-j2zz3/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
     {
      "store": "Disfit",
      "titulo": "PLATINUM WHEY PROTEIN 2 LBS - STAR NUTRITION",
@@ -132641,7 +132513,7 @@
     ],
     [
      "2026-12-16",
-     114076
+     108749
     ]
    ]
   },
@@ -133097,8 +132969,8 @@
    "cant": 910,
    "unidad": "g",
    "name": "Proteína Platinum Whey Isolada 2 LBS",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/x-16-22-bf374098f0a6652c4217839650722877-480-0.webp",
-   "desc": "Comprá Proteína Platinum Whey Isolate Star Nutrition 2 Lb original, whey protein isolada de rápida absorción. 15% OFF con transferencia o efectivo. Envío en el día en CABA y GBA y a todo el país.",
+   "imagen": "",
+   "desc": "",
    "sabores": [],
    "info": {},
    "ean": "",
@@ -133112,16 +132984,6 @@
      "url": "https://www.disfit.com.ar/productos/proteina-3kg-1-kg-de-creatina/",
      "exacto": true,
      "seen": "2026-10-11"
-    },
-    {
-     "store": "Recoleta al Fallo",
-     "titulo": "STAR - PLATINUM WHEY ISOLATE 2LB",
-     "price": 163748.75,
-     "lista": null,
-     "efectivo": 139186.0,
-     "url": "https://recoletaalfallo.com.ar/productos/star-collagen-whey-2lb-j2zz3/",
-     "exacto": true,
-     "seen": "2026-12-16"
     }
    ],
    "hist": [
@@ -134486,6 +134348,50 @@
     [
      "2026-12-16",
      1200000
+    ]
+   ]
+  },
+  {
+   "marca": "Taste",
+   "cat": "Proteína",
+   "tipo": "whey",
+   "linea": "crema dubai untable",
+   "cant": 160,
+   "unidad": "g",
+   "name": "TASTE",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/329-0f823710f1f0f9898917969523675941-480-0.webp",
+   "desc": "TASTE - CREMA UNTABLE DUBAI CON WHEY PROTEIN 160G en Recoleta al Fallo. Envíos a todo el país.",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Recoleta al Fallo",
+     "titulo": "TASTE - CREMA UNTABLE DUBAI CON WHEY PROTEIN 160G",
+     "price": 17498.75,
+     "lista": null,
+     "efectivo": 14874.0,
+     "url": "https://recoletaalfallo.com.ar/productos/ena-protein-bar/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-12-11",
+     17499
+    ],
+    [
+     "2026-12-13",
+     17499
+    ],
+    [
+     "2026-12-15",
+     17499
+    ],
+    [
+     "2026-12-16",
+     17499
     ]
    ]
   },
@@ -135877,32 +135783,12 @@
    "cant": 907,
    "unidad": "g",
    "name": "Xtrenght Advanced Whey Protein 2lbs",
-   "imagen": "https://acdn-us.mitiendanube.com/stores/006/824/192/products/xtrenght-advanced-frutilla-ac7b3836bea69f2b2d17968617007554-480-0.webp",
-   "desc": "Proteína Xtrenght Advanced Whey 2 lb sabor frutilla: aislada, hidrolizada y concentrada. 24 g de proteína por porción. Envíos a todo el país.",
+   "imagen": "https://ibplunoeukmkpdki.public.blob.vercel-storage.com/uploads/2026/05/Suplementate_Xtrenght_AdvancedWhey2Lbs_01.webp",
+   "desc": "Whey Proteína premium: blend de WPI + WPH + WPC con vitaminas C, B6, Zinc y Cromo. 24 g de proteína por porción. 30 servicios. 5 sabores. Industria argentina.",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
-    {
-     "store": "Entreno",
-     "titulo": "XTRENGHT Advanced Whey Protein 2 LBS",
-     "price": 105000.0,
-     "lista": null,
-     "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/xtrenght-best-whey-2-lbs/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    },
-    {
-     "store": "Recoleta al Fallo",
-     "titulo": "XTRENGHT - ADVANCED WHEY PROTEIN 907G FRUTILLA",
-     "price": 108625.0,
-     "lista": null,
-     "efectivo": 92331.0,
-     "url": "https://recoletaalfallo.com.ar/productos/whey-protein-body-advance-3kg/",
-     "exacto": true,
-     "seen": "2026-12-16"
-    },
     {
      "store": "Suplementate",
      "titulo": "Xtrenght Advanced Whey Protein 2lbs",
@@ -136161,7 +136047,7 @@
     ],
     [
      "2026-12-16",
-     105000
+     112375
     ]
    ]
   },
@@ -136179,6 +136065,16 @@
    "info": {},
    "ean": "",
    "ofertas": [
+    {
+     "store": "Entreno",
+     "titulo": "XTRENGHT Best Whey 2 LBS",
+     "price": 82000.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.entreno.com.ar/productos/xtrenght-best-whey-big-size-3-kg/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
     {
      "store": "Nutrición Muscular",
      "titulo": "Best Whey 2lbs XTRENGHT",
@@ -136447,7 +136343,7 @@
     ],
     [
      "2026-12-16",
-     82925
+     82000
     ]
    ]
   },
@@ -136734,13 +136630,23 @@
    "linea": "best xtrenght",
    "cant": 3000,
    "unidad": "g",
-   "name": "Xtrenght Best Whey Protein 3kg",
+   "name": "XTRENGHT Best Whey Big Size 3 KG",
    "imagen": "https://ibplunoeukmkpdki.public.blob.vercel-storage.com/uploads/2026/05/Suplementate_Xtrenght_BestWhey3Kgs_01-1.webp",
    "desc": "Whey Proteína argentina formato familiar de 3 Kgs con creatina + taurina + enzimas. 24 g de proteína por porción / 86 servicios. Sin T.A.C.C. Apto vegetarianos. 4 sabores.",
    "sabores": [],
    "info": {},
    "ean": "",
    "ofertas": [
+    {
+     "store": "Entreno",
+     "titulo": "XTRENGHT Best Whey Big Size 3 KG",
+     "price": 232000.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.entreno.com.ar/productos/xtrenght-best-whey-2-lbs/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
     {
      "store": "Suplementate",
      "titulo": "Xtrenght Best Whey Protein 3kg",
@@ -136989,7 +136895,7 @@
     ],
     [
      "2026-12-16",
-     260750
+     232000
     ]
    ]
   },
@@ -140261,7 +140167,7 @@
      "price": 19125.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/ena-zma-60-caps/",
+     "url": "https://www.entreno.com.ar/productos/ena-carnitina-pro-burn-60-caps/",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -140577,7 +140483,7 @@
      "price": 13855.0,
      "lista": null,
      "efectivo": null,
-     "url": "https://www.entreno.com.ar/productos/star-nutrition-zma-90-caps/",
+     "url": "https://www.entreno.com.ar/productos/ena-beta-alanine-60-tabs/",
      "exacto": true,
      "seen": "2026-12-16"
     },
@@ -143694,6 +143600,16 @@
    "ean": "606110365628",
    "ofertas": [
     {
+     "store": "Entreno",
+     "titulo": "GOLD NUTRITION ZMA 60 Cápsulas",
+     "price": 9999.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.entreno.com.ar/productos/gold-nutrition-bcaa-2000-120-capsulas/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    },
+    {
      "store": "Disfit",
      "titulo": "ZMA X 60 CAPS- GOLD NUTRITION",
      "price": 14876.0,
@@ -143971,7 +143887,7 @@
     ],
     [
      "2026-12-16",
-     14876
+     9999
     ]
    ]
   },
@@ -145871,6 +145787,46 @@
    "marca": "Leguilab",
    "cat": "Vitaminas",
    "tipo": "",
+   "linea": "acido alfa b6 lipoico tacc vegetales",
+   "cant": 60,
+   "unidad": "u",
+   "name": "LEGUILAB Acido Alfa Lipoico 600mg / Vitamina B6",
+   "imagen": "https://acdn-us.mitiendanube.com/stores/006/011/728/products/leguilab-acido-alfa-lipoico-60-caps-01-6dbd2ac577dcc5fcc617965115663100-480-0.webp",
+   "desc": "Suplemento de ácido alfa lipoico con vitamina B6 en 60 cápsulas vegetales. Apto vegano y libre de gluten. ¡Compralo hoy!",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Entreno",
+     "titulo": "LEGUILAB Acido Alfa Lipoico 600mg / Vitamina B6 - 60 Capsulas, Vegetales - Sin Tacc",
+     "price": 45000.0,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.entreno.com.ar/productos/leguilab-vitamina-k2-60-capsulas/",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": [
+    [
+     "2026-12-06",
+     45000
+    ],
+    [
+     "2026-12-08",
+     45000
+    ],
+    [
+     "2026-12-16",
+     45000
+    ]
+   ]
+  },
+  {
+   "marca": "Leguilab",
+   "cat": "Vitaminas",
+   "tipo": "",
    "linea": "zinc",
    "cant": 60,
    "unidad": "u",
@@ -147204,6 +147160,33 @@
      15248
     ]
    ]
+  },
+  {
+   "marca": "Natures Bounty",
+   "cat": "Vitaminas",
+   "tipo": "vitamina D",
+   "linea": "d iu vitaminico",
+   "cant": 150,
+   "unidad": "u",
+   "name": "Suplemento Vitaminico Natures Bounty Vitamina D 2000 IU x150 Capsulas",
+   "imagen": "https://www.centraloeste.com.ar/media/catalog/product/0/7/074312176210-0.jpg",
+   "desc": "Apoya huesos fuertes y salud inmunológica.",
+   "sabores": [],
+   "info": {},
+   "ean": "",
+   "ofertas": [
+    {
+     "store": "Central Oeste",
+     "titulo": "Suplemento Vitaminico Natures Bounty Vitamina D 2000 IU x150 Capsulas",
+     "price": 18112.8,
+     "lista": null,
+     "efectivo": null,
+     "url": "https://www.centraloeste.com.ar/74312176210-suplemento-vitaminico-natures-bounty-vitamina-d-2000-iu-x150cap.html",
+     "exacto": true,
+     "seen": "2026-12-16"
+    }
+   ],
+   "hist": []
   },
   {
    "marca": "Natures Bounty",
