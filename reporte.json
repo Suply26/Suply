@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-22T16:45:36+00:00",
- "segundos": 1576,
- "productos": 655,
+ "fecha": "2026-12-23T16:31:40+00:00",
+ "segundos": 1474,
+ "productos": 660,
  "comparables": 101,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 142,
+   "ofertas": 140,
    "paginas": 412,
    "productos_leidos": 412,
    "omitidos": {
@@ -15,7 +15,7 @@
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 142 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 140 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 1,
@@ -43,12 +43,12 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 37,
-   "paginas": 140,
-   "productos_leidos": 140,
+   "ofertas": 40,
+   "paginas": 142,
+   "productos_leidos": 142,
    "omitidos": {
-    "sin_stock": 7,
-    "no_es_suplemento_o_sin_tamano": 20
+    "no_es_suplemento_o_sin_tamano": 18,
+    "sin_stock": 5
    },
    "errores": [],
    "tipo": "sitemap",
@@ -62,12 +62,11 @@
   "Suplementate": {
    "estado": "ok",
    "ofertas": 194,
-   "paginas": 125,
+   "paginas": 274,
    "productos_leidos": 274,
    "omitidos": {
-    "sin_cambios_304": 149,
-    "no_es_suplemento_o_sin_tamano": 7,
-    "sin_stock": 11
+    "no_es_suplemento_o_sin_tamano": 24,
+    "sin_stock": 28
    },
    "errores": [],
    "tipo": "sitemap",
@@ -80,13 +79,13 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 75,
-   "paginas": 189,
+   "ofertas": 76,
+   "paginas": 187,
    "productos_leidos": 190,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 51,
-    "sin_cambios_304": 1
+    "no_es_suplemento_o_sin_tamano": 49,
+    "sin_cambios_304": 3
    },
    "errores": [],
    "tipo": "sitemap",
@@ -98,28 +97,29 @@
    }
   },
   "DeMusculos": {
-   "estado": "ok",
+   "estado": "parcial",
    "ofertas": 0,
    "paginas": 0,
    "productos_leidos": 0,
    "omitidos": {},
    "errores": [
-    "sitemap https://www.demusculos.com/sitemap.xml: HTTP 404 en https://www.demusculos.com/sitemap.xml"
+    "bloqueo: www.demusculos.com: acceso denegado (403) repetido"
    ],
-   "tipo": "sitemap",
+   "tipo": "auto",
    "errores_total": 1
   },
   "Morashop": {
    "estado": "ok",
    "ofertas": 0,
-   "paginas": 704,
-   "productos_leidos": 704,
+   "paginas": 717,
+   "productos_leidos": 717,
    "omitidos": {},
    "errores": [
-    "https://www.morashop.ar/productos/outlet-pre-nox-pump-grosz-nutrition-300-g-pre-entreno-con-beta-alanina-y-cafeina-sabor-naranja-30-servicios-1fmdn/: HTTP 404 en https://www.morashop.ar/productos/outlet-pre-nox-pump-gros"
+    "https://www.morashop.ar/productos/outlet-creatina-monohidrato-1-kg-ena-sport-micronizada-sin-sabor-scykn/: HTTP 404 en https://www.morashop.ar/productos/outlet-creatina-monohidrato-1-kg-ena-sport-micronizada-sin-sabor-sc",
+    "https://www.morashop.ar/productos/outlet-optimum-nutrition-creatina-micronizada-suplemento-en-polvo-pote-de-300g-sin-sabor-b9zqh/: HTTP 404 en https://www.morashop.ar/productos/outlet-optimum-nutrition-creatina-microniza"
    ],
    "tipo": "sitemap",
-   "errores_total": 1
+   "errores_total": 2
   },
   "Rosario Suplementos": {
    "estado": "ok",
@@ -151,12 +151,12 @@
   "ADN Nutrition": {
    "estado": "ok",
    "ofertas": 83,
-   "paginas": 513,
+   "paginas": 509,
    "productos_leidos": 517,
    "omitidos": {
-    "sin_stock": 173,
+    "sin_stock": 170,
     "no_es_suplemento_o_sin_tamano": 24,
-    "sin_cambios_304": 4
+    "sin_cambios_304": 8
    },
    "errores": [],
    "tipo": "sitemap",
@@ -169,12 +169,12 @@
   },
   "Farmacity": {
    "estado": "ok",
-   "ofertas": 110,
+   "ofertas": 111,
    "paginas": 25,
    "productos_leidos": 956,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 575,
-    "sin_stock": 211
+    "no_es_suplemento_o_sin_tamano": 570,
+    "sin_stock": 213
    },
    "errores": [],
    "tipo": "vtex",
@@ -197,12 +197,13 @@
   },
   "Entreno": {
    "estado": "ok",
-   "ofertas": 100,
-   "paginas": 433,
+   "ofertas": 103,
+   "paginas": 363,
    "productos_leidos": 433,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 14,
-    "sin_stock": 25
+    "sin_cambios_304": 70,
+    "no_es_suplemento_o_sin_tamano": 11,
+    "sin_stock": 21
    },
    "errores": [],
    "tipo": "sitemap",
@@ -215,11 +216,12 @@
   },
   "TR Fitness": {
    "estado": "ok",
-   "ofertas": 70,
-   "paginas": 156,
+   "ofertas": 71,
+   "paginas": 149,
    "productos_leidos": 156,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 20
+    "no_es_suplemento_o_sin_tamano": 17,
+    "sin_cambios_304": 7
    },
    "errores": [],
    "tipo": "sitemap",
@@ -231,15 +233,15 @@
    }
   },
   "3F Suplementos": {
-   "estado": "ok",
+   "estado": "parcial",
    "ofertas": 0,
    "paginas": 0,
    "productos_leidos": 0,
    "omitidos": {},
    "errores": [
-    "sitemap https://www.3fsuplementos.com.ar/sitemap.xml: HTTP 404 en https://www.3fsuplementos.com.ar/sitemap.xml"
+    "bloqueo: www.3fsuplementos.com.ar: acceso denegado (403) repetido"
    ],
-   "tipo": "sitemap",
+   "tipo": "auto",
    "errores_total": 1
   },
   "Megatone": {
@@ -255,20 +257,21 @@
    "errores_total": 1
   },
   "Central Oeste": {
-   "estado": "ok",
-   "ofertas": 78,
-   "paginas": 561,
-   "productos_leidos": 561,
-   "omitidos": {
-    "sin_stock": 389,
-    "no_es_suplemento_o_sin_tamano": 76
-   },
-   "errores": [],
+   "estado": "conservada",
+   "ofertas": 0,
+   "paginas": 0,
+   "productos_leidos": 0,
+   "omitidos": {},
+   "errores": [
+    "https://www.centraloeste.com.ar/77944849-zafran-snack-almendras-y-pasas-28grs.html: HTTP 503 en https://www.centraloeste.com.ar/77944849-zafran-snack-almendras-y-pasas-28grs.html",
+    "bloqueo: www.centraloeste.com.ar: demasiados errores 503 seguidos"
+   ],
    "tipo": "sitemap",
-   "errores_total": 0,
+   "errores_total": 2,
+   "nota": "leyó 0 ofertas y antes tenía 78: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 2,
+    "correctos": 0,
     "dudosos": 0
    }
   },
@@ -276,10 +279,10 @@
    "estado": "ok",
    "ofertas": 0,
    "paginas": 16,
-   "productos_leidos": 3987,
+   "productos_leidos": 3986,
    "omitidos": {
-    "sin_stock": 5642,
-    "no_es_suplemento_o_sin_tamano": 9919
+    "sin_stock": 5620,
+    "no_es_suplemento_o_sin_tamano": 9898
    },
    "errores": [],
    "tipo": "shopify",
