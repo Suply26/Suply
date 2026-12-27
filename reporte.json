@@ -1,25 +1,25 @@
 {
- "fecha": "2026-12-26T15:48:57+00:00",
- "segundos": 1482,
- "productos": 654,
- "comparables": 101,
+ "fecha": "2026-12-27T16:11:36+00:00",
+ "segundos": 1472,
+ "productos": 652,
+ "comparables": 100,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 144,
+   "ofertas": 141,
    "paginas": 412,
    "productos_leidos": 412,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 42
+    "no_es_suplemento_o_sin_tamano": 43
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 144 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 141 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 2,
-    "dudosos": 0
+    "correctos": 1,
+    "dudosos": 1
    }
   },
   "ENA Sport": {
@@ -43,11 +43,11 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 48,
+   "ofertas": 45,
    "paginas": 147,
    "productos_leidos": 147,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 22,
+    "no_es_suplemento_o_sin_tamano": 24,
     "sin_stock": 4
    },
    "errores": [],
@@ -79,12 +79,12 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 77,
+   "ofertas": 75,
    "paginas": 190,
    "productos_leidos": 190,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 50
+    "no_es_suplemento_o_sin_tamano": 52
    },
    "errores": [],
    "tipo": "sitemap",
@@ -168,8 +168,8 @@
    "paginas": 25,
    "productos_leidos": 956,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 582,
-    "sin_stock": 211
+    "no_es_suplemento_o_sin_tamano": 575,
+    "sin_stock": 210
    },
    "errores": [],
    "tipo": "vtex",
@@ -192,31 +192,29 @@
   },
   "Entreno": {
    "estado": "ok",
-   "ofertas": 107,
-   "paginas": 432,
+   "ofertas": 103,
+   "paginas": 433,
    "productos_leidos": 433,
    "omitidos": {
     "no_es_suplemento_o_sin_tamano": 16,
-    "sin_stock": 24,
-    "sin_cambios_304": 1
+    "sin_stock": 25
    },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 1,
-    "dudosos": 1
+    "correctos": 2,
+    "dudosos": 0
    }
   },
   "TR Fitness": {
    "estado": "ok",
-   "ofertas": 69,
-   "paginas": 154,
+   "ofertas": 68,
+   "paginas": 156,
    "productos_leidos": 156,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 19,
-    "sin_cambios_304": 2
+    "no_es_suplemento_o_sin_tamano": 21
    },
    "errores": [],
    "tipo": "sitemap",
@@ -273,10 +271,10 @@
    "estado": "ok",
    "ofertas": 0,
    "paginas": 16,
-   "productos_leidos": 3980,
+   "productos_leidos": 3974,
    "omitidos": {
-    "sin_stock": 5535,
-    "no_es_suplemento_o_sin_tamano": 9936
+    "sin_stock": 5572,
+    "no_es_suplemento_o_sin_tamano": 9879
    },
    "errores": [],
    "tipo": "shopify",
