@@ -1,12 +1,12 @@
 {
- "fecha": "2027-01-01T17:34:55+00:00",
- "segundos": 2120,
- "productos": 649,
- "comparables": 100,
+ "fecha": "2027-01-02T16:19:40+00:00",
+ "segundos": 1470,
+ "productos": 659,
+ "comparables": 102,
  "tiendas": {
   "Disfit": {
    "estado": "conservada",
-   "ofertas": 115,
+   "ofertas": 112,
    "paginas": 416,
    "productos_leidos": 416,
    "omitidos": {
@@ -15,7 +15,7 @@
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 115 ofertas y antes tenía 3876: se conserva la lectura anterior",
+   "nota": "leyó 112 ofertas y antes tenía 3876: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -43,12 +43,12 @@
   },
   "Recoleta al Fallo": {
    "estado": "ok",
-   "ofertas": 45,
+   "ofertas": 47,
    "paginas": 147,
    "productos_leidos": 147,
    "omitidos": {
     "sin_stock": 6,
-    "no_es_suplemento_o_sin_tamano": 20
+    "no_es_suplemento_o_sin_tamano": 18
    },
    "errores": [],
    "tipo": "sitemap",
@@ -62,12 +62,12 @@
   "Suplementate": {
    "estado": "ok",
    "ofertas": 193,
-   "paginas": 167,
+   "paginas": 198,
    "productos_leidos": 274,
    "omitidos": {
-    "sin_cambios_304": 107,
-    "sin_stock": 13,
-    "no_es_suplemento_o_sin_tamano": 13
+    "no_es_suplemento_o_sin_tamano": 19,
+    "sin_stock": 19,
+    "sin_cambios_304": 76
    },
    "errores": [],
    "tipo": "sitemap",
@@ -80,12 +80,12 @@
   },
   "Nutrición Muscular": {
    "estado": "ok",
-   "ofertas": 76,
+   "ofertas": 73,
    "paginas": 190,
    "productos_leidos": 190,
    "omitidos": {
     "sin_stock": 28,
-    "no_es_suplemento_o_sin_tamano": 50
+    "no_es_suplemento_o_sin_tamano": 53
    },
    "errores": [],
    "tipo": "sitemap",
@@ -97,15 +97,15 @@
    }
   },
   "DeMusculos": {
-   "estado": "parcial",
+   "estado": "ok",
    "ofertas": 0,
    "paginas": 0,
    "productos_leidos": 0,
    "omitidos": {},
    "errores": [
-    "bloqueo: www.demusculos.com: acceso denegado (403) repetido"
+    "sitemap https://www.demusculos.com/sitemap.xml: HTTP 404 en https://www.demusculos.com/sitemap.xml"
    ],
-   "tipo": "auto",
+   "tipo": "sitemap",
    "errores_total": 1
   },
   "Morashop": {
@@ -147,15 +147,17 @@
    }
   },
   "ADN Nutrition": {
-   "estado": "conservada",
-   "ofertas": 0,
-   "paginas": 0,
-   "productos_leidos": 0,
-   "omitidos": {},
+   "estado": "ok",
+   "ofertas": 85,
+   "paginas": 530,
+   "productos_leidos": 530,
+   "omitidos": {
+    "sin_stock": 174,
+    "no_es_suplemento_o_sin_tamano": 26
+   },
    "errores": [],
    "tipo": "sitemap",
    "errores_total": 0,
-   "nota": "leyó 0 ofertas y antes tenía 85: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -164,12 +166,12 @@
   },
   "Farmacity": {
    "estado": "ok",
-   "ofertas": 110,
+   "ofertas": 109,
    "paginas": 25,
    "productos_leidos": 955,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 589,
-    "sin_stock": 204
+    "no_es_suplemento_o_sin_tamano": 581,
+    "sin_stock": 206
    },
    "errores": [],
    "tipo": "vtex",
@@ -192,11 +194,11 @@
   },
   "Entreno": {
    "estado": "ok",
-   "ofertas": 134,
+   "ofertas": 131,
    "paginas": 435,
    "productos_leidos": 435,
    "omitidos": {
-    "no_es_suplemento_o_sin_tamano": 17,
+    "no_es_suplemento_o_sin_tamano": 18,
     "sin_stock": 26
    },
    "errores": [],
@@ -204,8 +206,8 @@
    "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 1,
-    "dudosos": 1
+    "correctos": 2,
+    "dudosos": 0
    }
   },
   "TR Fitness": {
@@ -226,52 +228,41 @@
    }
   },
   "3F Suplementos": {
-   "estado": "parcial",
+   "estado": "ok",
    "ofertas": 0,
    "paginas": 0,
    "productos_leidos": 0,
    "omitidos": {},
    "errores": [
-    "bloqueo: www.3fsuplementos.com.ar: acceso denegado (403) repetido"
+    "sitemap https://www.3fsuplementos.com.ar/sitemap.xml: HTTP 404 en https://www.3fsuplementos.com.ar/sitemap.xml"
    ],
-   "tipo": "auto",
+   "tipo": "sitemap",
    "errores_total": 1
   },
   "Megatone": {
-   "estado": "parcial",
+   "estado": "ok",
    "ofertas": 0,
    "paginas": 0,
    "productos_leidos": 0,
    "omitidos": {},
    "errores": [
-    "bloqueo: www.megatone.net: demasiados fallos de conexión seguidos"
+    "sitemap https://www.megatone.net/sitemap.xml: HTTP 404 en https://www.megatone.net/sitemap.xml"
    ],
-   "tipo": "auto",
+   "tipo": "sitemap",
    "errores_total": 1
   },
   "Central Oeste": {
-   "estado": "parcial",
-   "ofertas": 52,
-   "paginas": 268,
-   "productos_leidos": 268,
+   "estado": "ok",
+   "ofertas": 70,
+   "paginas": 481,
+   "productos_leidos": 481,
    "omitidos": {
-    "sin_stock": 156,
-    "no_es_suplemento_o_sin_tamano": 42
+    "sin_stock": 304,
+    "no_es_suplemento_o_sin_tamano": 89
    },
-   "errores": [
-    "https://www.centraloeste.com.ar/7798418980016-fruch-snack-x35gr-manzana-roja-deshidratada.html: HTTP 503 en https://www.centraloeste.com.ar/7798418980016-fruch-snack-x35gr-manzana-roja-deshidratada.html",
-    "https://www.centraloeste.com.ar/0617395130641-colageno-star-nutrition-hidrolizado-limon-x210gr.html: HTTP 503 en https://www.centraloeste.com.ar/0617395130641-colageno-star-nutrition-hidrolizado-limon-x210gr.html",
-    "https://www.centraloeste.com.ar/0619660878975-suplemento-deportivo-star-nutrition-whey-protein-chocolate-x908gr.html: HTTP 503 en https://www.centraloeste.com.ar/0619660878975-suplemento-deportivo-star-nutrition-whey-pro",
-    "https://www.centraloeste.com.ar/0619660878777-suplemento-deportivo-star-nutrition-whey-protein-choco-platinium-x908g.html: HTTP 503 en https://www.centraloeste.com.ar/0619660878777-suplemento-deportivo-star-nutrition-whe",
-    "https://www.centraloeste.com.ar/7790033342149-tratamiento-capilar-elvive-collagen-lifter-x300gr.html: HTTP 503 en https://www.centraloeste.com.ar/7790033342149-tratamiento-capilar-elvive-collagen-lifter-x300gr.html",
-    "https://www.centraloeste.com.ar/7790033342125-acondicionador-elvive-collagen-lifter-x400ml.html: HTTP 503 en https://www.centraloeste.com.ar/7790033342125-acondicionador-elvive-collagen-lifter-x400ml.html",
-    "https://www.centraloeste.com.ar/7790033342118-acondicionador-elvive-collagen-lifter-x200ml.html: HTTP 503 en https://www.centraloeste.com.ar/7790033342118-acondicionador-elvive-collagen-lifter-x200ml.html",
-    "https://www.centraloeste.com.ar/7791001003505-biferdil-balsamo-x400ml-vitaminado.html: HTTP 503 en https://www.centraloeste.com.ar/7791001003505-biferdil-balsamo-x400ml-vitaminado.html",
-    "https://www.centraloeste.com.ar/3499320008341-cetaphil-dermo-control-barra-facial-limpiadora-127g.html: HTTP 503 en https://www.centraloeste.com.ar/3499320008341-cetaphil-dermo-control-barra-facial-limpiadora-127g.html",
-    "https://www.centraloeste.com.ar/3337875685818-la-roche-posay-lipikar-hidratante-facial-x400ml-5-urea.html: HTTP 503 en https://www.centraloeste.com.ar/3337875685818-la-roche-posay-lipikar-hidratante-facial-x400ml-5-urea."
-   ],
+   "errores": [],
    "tipo": "sitemap",
-   "errores_total": 10,
+   "errores_total": 0,
    "enlaces_verificados": {
     "probados": 2,
     "correctos": 2,
@@ -284,8 +275,8 @@
    "paginas": 16,
    "productos_leidos": 3972,
    "omitidos": {
-    "sin_stock": 5600,
-    "no_es_suplemento_o_sin_tamano": 9844
+    "sin_stock": 5615,
+    "no_es_suplemento_o_sin_tamano": 9829
    },
    "errores": [],
    "tipo": "shopify",
@@ -298,15 +289,15 @@
    "productos_leidos": 0,
    "omitidos": {},
    "errores": [
-    "sitemap https://www.nutrishop.com.ar/sitemap.xml: HTTP 404 en https://www.nutrishop.com.ar/sitemap.xml"
+    "sitemap https://www.nutrishop.com.ar/sitemap.xml: HTTP 403 en https://www.nutrishop.com.ar/sitemap.xml"
    ],
    "tipo": "sitemap",
    "errores_total": 1,
    "nota": "leyó 0 ofertas y antes tenía 168: se conserva la lectura anterior",
    "enlaces_verificados": {
     "probados": 2,
-    "correctos": 2,
-    "dudosos": 0
+    "correctos": 0,
+    "dudosos": 2
    }
   },
   "Mercado Libre": {
